@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MUUS Shop</title>
+<meta name="description" content="MUUS — თერმოქრომული ბალაკლავები, რომლებიც სხეულის სითბოზე ფერს იცვლის. რვა მოდელი, თითოეული საქართველოს ერთ მთას ეძღვნება.">
+<meta name="theme-color" content="#0B1020">
+<link rel="icon" type="image/png" sizes="32x32" href="a/favicon-32.png">
+<link rel="icon" type="image/png" sizes="512x512" href="a/icon-512.png">
+<link rel="apple-touch-icon" href="a/apple-touch-icon.png">
+<!-- Share preview (full links: Facebook and Instagram need them) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MUUS">
+<meta property="og:title" content="MUUS — თერმოქრომული ბალაკლავები">
+<meta property="og:description" content="ქსოვილი სხეულის სითბოზე ფერს იცვლის. რვა ბალაკლავა — თითოეული საქართველოს ერთ მთას ეძღვნება.">
+<meta property="og:url" content="https://muus.ge/">
+<meta property="og:image" content="https://muus.ge/a/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ka_GE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Krona+One&family=Hanken+Grotesk:wght@400;500;700&family=Noto+Sans+Georgian:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: dark MUUS bar with the white logo, off-white shop floor, photography first. One gradient (cobalt to heat) marks every call to action. */
+:root{--bg:#FBFBF9;--ink:#0A0D14;--night:#0B1020;--cobalt:#2F5BFF;--heat:#38E08C;--line:#E2E2DC;--mute:#5E6573;--tile:#EEEEEC;--display:'Krona One','Noto Sans Georgian',sans-serif;--body:'Hanken Grotesk','Noto Sans Georgian',sans-serif;color-scheme:light}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.1;text-wrap:balance}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:inherit}img,video{max-width:100%;display:block}
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+html[lang=en] .up{text-transform:uppercase;letter-spacing:.12em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1.5px solid currentColor;background:none;padding:13px 24px;border-radius:999px;font-weight:700;text-decoration:none;transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.solid{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn.heat{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn.grad{background:linear-gradient(90deg,var(--cobalt),var(--heat));background-origin:border-box;border:0;color:#fff}
+.btn svg{width:18px;height:18px;margin-right:8px;flex:none}
+#ordWa,#ordIg,#ordFb{color:#fff;border-color:transparent}#ordWa{background:#25D366}#ordIg{background:linear-gradient(45deg,#833AB4,#C13584,#E1306C)}#ordFb{background:linear-gradient(135deg,#00B2FF,#006AFF)}
+.btn:disabled{opacity:.5;cursor:default;transform:none}
+.story .eyebrow{position:relative;top:-12px}
+.eyebrow{font-size:12px;font-weight:700;color:var(--cobalt);margin-bottom:12px;display:block}
+.sechead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.sechead h2{font-size:clamp(26px,3.6vw,44px)}.sechead p{color:var(--mute);max-width:44ch}
+section.s{padding:72px 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:700px){section.s{padding:48px 0}}
+
+/* ticker */
+.ann{background:var(--bg);border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;font-size:12px;font-weight:700;padding:8px 0}
+.ann div{display:inline-block;animation:slide 40s linear infinite}.ann span{margin:0 22px}.ann i{color:var(--cobalt);font-style:normal}
+@keyframes slide{to{transform:translateX(-50%)}}
+/* header */
+header.top{position:sticky;top:0;z-index:30;background:var(--ink);color:#fff}
+header.top .wrap{display:flex;align-items:center;gap:26px;height:64px}
+.logo img{height:22px;width:auto}
+nav.main{display:flex;gap:24px;font-weight:500;font-size:15px;margin-left:12px}
+nav.main a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent;color:#D7DCE6}
+#smile{scroll-margin-top:90px}
+nav.main a:hover,nav.main a[aria-current=page]{color:#fff;border-color:var(--heat)}
+.tools{display:flex;gap:10px;align-items:center;margin-left:auto}
+.lang{display:flex;border:1.5px solid rgba(255,255,255,.5);border-radius:999px;overflow:hidden}
+.lang button{border:0;background:none;padding:5px 11px;font-size:13px;font-weight:700;color:#fff}
+.lang button[aria-pressed=true]{background:#fff;color:var(--ink)}
+.cartbtn{border:1.5px solid rgba(255,255,255,.5);background:none;border-radius:999px;padding:7px 16px;font-weight:700;font-size:14px;color:#fff}
+.cartbtn b{display:inline-grid;place-items:center;min-width:20px;height:20px;border-radius:99px;background:var(--heat);color:var(--ink);font-size:12px;margin-left:6px}
+.burger{display:none;width:42px;height:38px;border:1.5px solid rgba(255,255,255,.5);background:none;border-radius:999px;color:#fff;align-items:center;justify-content:center;cursor:pointer;padding:0}
+@media(max-width:820px){header.top .wrap{flex-wrap:wrap;height:auto;padding-top:13px;padding-bottom:13px;gap:0 12px}.logo{margin-right:auto}.logo img{height:19px}.tools{gap:6px}.cartbtn{padding:7px 11px;font-size:13px}.burger{display:inline-flex;width:38px}nav.main{order:3;width:100%;margin:0;display:none;flex-direction:column;gap:0;padding:8px 0 4px}header.top.mopen nav.main{display:flex}nav.main a{white-space:nowrap;padding:14px 2px;font-size:17px;border-bottom:1px solid rgba(255,255,255,.1)}nav.main a[aria-current=page]{border-color:var(--heat)}nav.main a:last-child{border-bottom:0}}
+@media(max-width:380px){#cartLbl{display:none}.cartbtn{display:inline-flex;align-items:center;padding:7px 10px}.cartbtn::before{content:"";width:18px;height:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 7h12l-1 13H7L6 7z'/%3E%3Cpath d='M9 7a3 3 0 0 1 6 0'/%3E%3C/svg%3E") center/contain no-repeat}.cartbtn b{margin-left:6px}.lang button{padding-left:10px;padding-right:10px}}
+@media(max-width:340px){.logo img{height:16px}.lang button{padding-left:8px;padding-right:8px}.burger{width:36px}}
+/* hero */
+.hero .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center;padding-top:46px;padding-bottom:46px}
+.hero h1{font-size:clamp(32px,5vw,62px)}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--cobalt),#18B96A);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.sub{max-width:44ch;margin:20px 0 28px;font-size:18px;color:var(--mute)}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap}
+.vframe{border-radius:28px;overflow:hidden;background:var(--tile);aspect-ratio:16/10}
+.vframe video,.vframe img{width:100%;height:100%;object-fit:cover}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+/* group band */
+.band{background:#fff;border-block:1px solid var(--line)}
+.band img{margin:0 auto;width:100%;max-width:1400px}
+/* tiles */
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tile{position:relative;border-radius:24px;overflow:hidden;background:#fff;border:1px solid var(--line);aspect-ratio:4/5;text-decoration:none;display:block}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.tile:hover img{transform:scale(1.05)}
+.tile .lb{position:absolute;left:14px;right:14px;bottom:14px;background:rgba(255,255,255,.92);backdrop-filter:blur(6px);border-radius:16px;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.tile h3{font-size:17px}.tile small{color:var(--mute);font-weight:700}
+@media(max-width:760px){.tiles{grid-template-columns:1fr}.tile{aspect-ratio:1/1}}
+/* trust */
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.trust div{border-top:2px solid var(--ink);padding-top:12px;font-weight:700;font-size:14px}
+.trust span{display:block;font-weight:400;color:var(--mute);font-size:13px}
+@media(max-width:760px){.trust{grid-template-columns:1fr 1fr}}
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{display:flex;flex-direction:column}
+.card .im{position:relative;display:block;border-radius:20px;overflow:hidden;background:var(--tile);aspect-ratio:4/5}
+.card .im video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .4s}
+.card .im.pl video{opacity:1}
+.card .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .5s}
+.card .im img.h{opacity:0}
+.card:hover .im img.h{opacity:1}
+.badge{position:absolute;z-index:2;top:12px;left:12px;background:var(--ink);color:#fff;font-size:11px;font-weight:700;padding:5px 10px;border-radius:99px}
+.card .meta{padding:14px 2px;display:grid;gap:6px}
+.card h3{font-size:14px;font-family:var(--body);font-weight:700;line-height:1.3;text-decoration:none}
+.card h3 span{color:var(--mute);font-weight:500;margin-left:6px}
+.card a{text-decoration:none}
+.sw{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--mute)}
+.sw i{flex:none;width:44px;height:12px;border-radius:99px;display:block}
+.price{display:flex;justify-content:space-between;align-items:center;margin-top:4px}
+.price b{font-size:17px}
+.add{border:1.5px solid var(--ink);background:none;border-radius:999px;padding:8px 14px;font-weight:700;font-size:13px;transition:background .2s,color .2s}
+.add:hover{background:var(--ink);color:#fff}
+.upsell{margin-top:34px}.upsell h3{font-size:20px;margin:0 0 14px}.ups{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.upc{border:1px solid var(--line);border-radius:16px;padding:10px;background:#fff;display:grid;gap:8px;align-content:start}.upc img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;display:block;background:#eee}.upc h4{font-size:14px;margin:0}.upc .row{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:13px;font-weight:700;flex-wrap:wrap}.upc .was{font-weight:400;color:var(--mute)}@media(max-width:560px){.ups{grid-template-columns:repeat(2,1fr)}.upc:nth-child(3){display:none}}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,1fr);gap:12px}}
+/* marquee */
+.m2{background:var(--ink);color:#fff;overflow:hidden;white-space:nowrap;padding:16px 0;font-family:'Krona One',sans-serif;font-size:clamp(18px,2.6vw,30px)}
+.m2 div{display:inline-block;animation:slide 26s linear infinite}.m2 span{margin:0 26px}
+/* story block */
+.svid{border-radius:24px;overflow:hidden;aspect-ratio:4/5;background:#dbe6f3}.svid video{width:100%;height:100%;object-fit:cover;display:block}
+.story{display:grid;grid-template-columns:1.2fr 1fr;gap:50px;align-items:center}
+.story h2{font-size:clamp(26px,3.6vw,46px);margin-bottom:18px}h2 .hl,h1 .hl{height:.78em;width:auto;display:inline-block;vertical-align:-.06em}.story p{color:var(--mute);max-width:54ch;font-size:17px;margin-bottom:12px}
+.stats{display:grid;gap:12px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px 22px;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.stat b{font-family:var(--display);font-weight:400;font-size:clamp(24px,3vw,38px)}.stat span{color:var(--mute);font-size:14px;text-align:right}
+@media(max-width:820px){.story{grid-template-columns:1fr}}
+/* reel */
+.reel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.reel a{flex:0 0 min(340px,80%);scroll-snap-align:start;min-width:0;text-decoration:none;position:relative;border-radius:20px;overflow:hidden;background:var(--tile);aspect-ratio:16/11}
+.reel video{width:100%;height:100%;object-fit:cover}
+.reel span{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.92);border-radius:99px;padding:6px 12px;font-weight:700;font-size:13px}
+/* before after */
+.dark{background:var(--night);color:#fff}
+.dark .sechead p{color:#AEB8CC}
+.ba{position:relative;max-width:520px;margin:0 auto;border-radius:24px;overflow:hidden;aspect-ratio:4/5;background:var(--tile);user-select:none;touch-action:pan-y}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .w{clip-path:inset(0 0 0 50%)}
+.ba .line{position:absolute;top:0;bottom:0;left:50%;width:2px;background:#fff;pointer-events:none;box-shadow:0 0 8px rgba(0,0,0,.4)}
+.ba .line::after{content:"\2194";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:42px;height:42px;border-radius:50%;background:#fff;color:var(--ink);display:grid;place-items:center;font-weight:700}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba .tag{position:absolute;bottom:14px;font-size:12px;font-weight:700;padding:5px 12px;border-radius:99px;background:rgba(10,13,20,.75);color:#fff}
+/* drop */
+.dropbox{background:var(--ink);color:#fff;border-radius:28px;padding:clamp(26px,5vw,56px);display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.dropbox h2{font-size:clamp(24px,3.4vw,40px)}.dropbox p{color:#B8C0D0;margin-top:10px}
+.dropbox form{display:flex;gap:10px;flex-wrap:wrap}
+.dropbox input{flex:1;min-width:200px;border:1.5px solid rgba(255,255,255,.35);background:transparent;color:#fff;border-radius:999px;padding:13px 20px;font:inherit}
+.dropbox .msg{width:100%;color:var(--heat);font-weight:700;min-height:1.4em}
+@media(max-width:820px){.dropbox{grid-template-columns:1fr}}
+/* page head */
+.phead{padding:44px 0 10px}.phead h1{font-size:clamp(30px,4.6vw,56px)}.phead p{color:var(--mute);max-width:56ch;margin-top:12px}
+.crumbs{font-size:13px;color:var(--mute);margin-bottom:14px}.crumbs a{text-decoration:none}.crumbs a:hover{text-decoration:underline}
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:22px 0;flex-wrap:wrap;color:var(--mute);font-size:14px}
+.toolbar select{border:1.5px solid var(--ink);border-radius:999px;padding:8px 14px;font:inherit;background:#fff;color:var(--ink)}
+/* product page */
+.pdp{display:grid;grid-template-columns:1.15fr 1fr;gap:44px;padding:20px 0 60px;align-items:start}
+.gal{display:grid;grid-template-columns:78px 1fr;gap:12px}
+.thumbs{display:grid;gap:10px;align-content:start}
+.thumbs button{border:2px solid transparent;border-radius:12px;overflow:hidden;padding:0;background:var(--tile);aspect-ratio:4/5}
+.thumbs button[aria-current=true]{border-color:var(--ink)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.gmain{position:relative;border-radius:24px;overflow:hidden;background:var(--tile);aspect-ratio:4/5}
+.gmain img,.gmain video{width:100%;height:100%;object-fit:cover}
+.info{display:grid;gap:16px;position:sticky;top:90px}
+.info h1{font-size:clamp(28px,3.4vw,44px)}
+.info .ka{font-size:20px;color:var(--mute);margin-top:6px;font-weight:500}
+.info .pr{font-size:28px;font-weight:700}
+.seg{display:flex;gap:8px;flex-wrap:wrap}.seg button{border:1.5px solid var(--ink);background:none;border-radius:999px;padding:9px 18px;font-weight:700}
+.seg button[aria-pressed=true]{background:var(--ink);color:#fff}
+.acc details{border-top:1.5px solid var(--ink);padding:14px 0}.acc details:last-child{border-bottom:1.5px solid var(--ink)}
+.acc summary{list-style:none;cursor:pointer;font-weight:700;display:flex;justify-content:space-between;gap:12px}
+.acc summary::-webkit-details-marker{display:none}.acc summary::after{content:"+";font-size:22px;line-height:1;transition:transform .2s}
+.acc details[open] summary::after{transform:rotate(45deg)}
+.acc p{color:var(--mute);margin-top:10px}.acc ul{color:var(--mute);margin:10px 0 0;padding-left:20px;display:grid;gap:6px}.acc ul b{color:var(--ink)}
+@media(max-width:900px){.pdp{grid-template-columns:1fr}.info{position:static}.gal{grid-template-columns:1fr}.thumbs{grid-auto-flow:column;grid-auto-columns:64px;order:2;overflow-x:auto}}
+/* mountains list */
+.mts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.pv{max-width:320px;margin:0 auto;border-radius:24px;overflow:hidden;aspect-ratio:9/16;background:#dbe6f3}.pv video{width:100%;height:100%;object-fit:cover;display:block}@media(min-width:821px){.story .pv{margin:0 60px 0 auto}.story>.phead{align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;padding:6px 0 18px!important}}
+.mt{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px;text-decoration:none;display:grid;gap:6px}
+.mt b{font-family:var(--display);font-weight:400;font-size:26px}.mt small{color:var(--mute)}
+.mts>.mt{align-content:start}
+.mt:hover{border-color:var(--ink)}
+.mt.ph{position:relative;aspect-ratio:4/5;align-content:start;color:#fff;border:0;background-size:cover;background-position:42% 50%;overflow:hidden}
+.mt.ph::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,10,24,.78) 0,rgba(6,10,24,.35) 45%,rgba(6,10,24,0) 75%)}
+.mt.ph>*{position:relative}.mt.ph.lt{color:#0B1220}.mt.ph.lt::before{background:linear-gradient(180deg,rgba(255,255,255,.88) 0,rgba(255,255,255,.55) 45%,rgba(255,255,255,0) 75%)}
+.mt.ph.lt small{color:rgba(11,18,32,.78)}.mt.ph.lt span{text-shadow:none}
+.mt.ph span{text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.mt.ph small{color:rgba(255,255,255,.82)}
+@media(max-width:900px){.mts{grid-template-columns:repeat(2,1fr)}}
+/* faq + contact */
+.faq details{border-top:1.5px solid var(--ink);padding:16px 0}.faq details:last-child{border-bottom:1.5px solid var(--ink)}
+.faq summary{list-style:none;cursor:pointer;font-weight:700;font-size:17px;display:flex;justify-content:space-between;gap:14px}
+.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";font-size:24px;line-height:1;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}.faq p{color:var(--mute);margin-top:10px;max-width:60ch}.faq ul{color:var(--mute);margin:10px 0 0;padding-left:20px;max-width:60ch;display:grid;gap:6px}.faq ul b{color:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+.form{display:grid;gap:12px}
+.form label{font-size:12px;font-weight:700}
+.form input,.form textarea{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;font:inherit;background:#fff}
+.form textarea{min-height:140px;resize:vertical}
+@media(min-width:821px){.cfaq{padding-top:56px}.clinks{display:grid;gap:12px;justify-items:start;margin-top:26px}.clinks .btn{width:100%;max-width:420px;justify-content:flex-start}}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+/* soon strip */
+.soon{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.soon figure{border-radius:20px;overflow:hidden;background:#fff;border:1px solid var(--line);aspect-ratio:4/5;position:relative}
+.soon img{width:100%;height:100%;object-fit:cover}
+.soon figcaption{position:absolute;left:10px;bottom:10px;background:rgba(255,255,255,.92);border-radius:99px;padding:5px 12px;font-size:12px;font-weight:700}
+@media(max-width:800px){.soon{grid-template-columns:repeat(2,1fr)}}
+/* footer */
+.legal{max-width:760px;padding:10px 0 70px}.legal h2{font-size:21px;margin:34px 0 10px}.legal p,.legal li{color:#2B3140}.legal p{margin:0 0 12px}.legal ul{margin:0 0 12px;padding-left:20px;display:grid;gap:8px}.legal a{color:var(--cobalt)}.legal .upd{color:var(--mute);font-size:14px}.cons a{color:inherit;text-decoration:underline}
+footer{background:var(--ink);color:#C5CCDA;padding:50px 0 60px;font-size:14px;margin-top:40px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+footer img{height:24px;margin-bottom:14px}footer a{display:block;text-decoration:none;padding:3px 0}footer a:hover{color:#fff}
+footer h4{color:#fff;font-size:13px;margin-bottom:8px}
+footer .fine{grid-column:1/-1;border-top:1px solid #222836;padding-top:18px;color:#8C96AA;font-size:13px}
+@media(max-width:760px){footer .wrap{grid-template-columns:1fr}}
+/* modal-free: cart drawer + toast */
+.li{display:grid;grid-template-columns:88px 1fr auto;gap:16px;align-items:center;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.li img{border-radius:12px;aspect-ratio:4/5;object-fit:cover;width:88px}
+.li h4{font-size:14px}
+.qty{display:flex;align-items:center;gap:8px;margin-top:4px}
+.qty button{width:26px;height:26px;border-radius:50%;border:1.5px solid var(--ink);background:none;font-weight:700;line-height:1}
+.tot{display:flex;justify-content:space-between;font-size:18px;font-weight:700}
+.cartpg{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;padding:20px 0 70px;align-items:start}
+.cartpg .body{display:grid;gap:16px;align-content:start}
+.cartbox{border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;gap:12px;align-content:start;background:#fff;position:sticky;top:90px}.cartpg>.cartbox{margin-top:44px}
+.cartbox fieldset{border:0;padding:0;display:grid;gap:8px}.cartbox legend{font-weight:700;font-size:14px;margin-bottom:6px}
+.steps{background:#f3f6fb;border-radius:14px;padding:14px 16px;margin:0 0 14px}.steps h3{font-size:15px;margin:0 0 8px}.steps ol{margin:0;padding-left:20px;display:grid;gap:6px;font-size:14px}
+.ordf{display:grid;gap:8px;margin:14px 0 4px}.ordf label{font-size:13px;font-weight:600;display:grid;gap:4px}.ordf input,.ordf select{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:11px 12px;font:inherit;font-weight:400;background:#fff;color:var(--ink)}.ordf .hint{font-size:12.5px;color:var(--mute);margin:0}.ordf .need{color:#c0392b}
+.cartbox label.opt{display:flex;gap:10px;align-items:flex-start;font-size:14px;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px}
+@media(max-width:820px){.cartpg{grid-template-columns:1fr;gap:24px}.cartbox{position:static}.cartpg>.cartbox{margin-top:0}}
+.empty{color:var(--mute);text-align:center;padding:40px 0}
+.ok{background:#E8FBF1;border:1.5px solid var(--heat);border-radius:14px;padding:14px;font-size:14px}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,30px);background:var(--ink);color:#fff;padding:12px 20px;border-radius:99px;font-weight:700;font-size:14px;z-index:90;opacity:0;pointer-events:none;transition:.3s}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+.pu{position:fixed;inset:0;z-index:120;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(6,9,18,.72)}
+.pu.on{display:flex}
+.pu .box{position:relative;width:100%;max-width:420px;background:#fff;border-radius:22px;padding:30px 26px 24px;text-align:center;max-height:94vh;overflow:auto}
+.pu .x{position:absolute;right:12px;top:10px;border:0;background:none;font-size:26px;line-height:1;cursor:pointer;color:var(--mute)}
+.pu h3{font-family:'Krona One',sans-serif;font-size:21px;margin:0 0 8px;line-height:1.2}
+.pu p{color:var(--mute);font-size:14px;margin:0 0 16px}
+.pu input[type=email],.pu input[type=tel],.pu input[type=text]{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:13px 14px;font:inherit;margin-bottom:10px}
+.pu .btn{width:100%}
+.pu .skip{display:block;margin:12px auto 0;background:none;border:0;color:var(--mute);text-decoration:underline;cursor:pointer;font:inherit;font-size:13px}
+.pu .cons{display:flex;gap:8px;text-align:left;font-size:12px;color:var(--mute);margin:0 0 12px;align-items:flex-start}
+.scr{position:relative;width:240px;height:240px;margin:0 auto 14px;border-radius:18px;overflow:hidden;background:var(--night);display:flex;align-items:center;justify-content:center;color:#fff;font-family:'Krona One',sans-serif;font-size:19px;padding:14px}
+.scr canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
+.pu .perr{color:#B3261E;font-size:13px;margin:-4px 0 8px;min-height:0}
+.code{display:inline-block;border:2px dashed var(--cobalt);border-radius:12px;padding:12px 20px;font-family:'Krona One',sans-serif;font-size:18px;letter-spacing:.04em;cursor:pointer;margin:4px 0 16px;background:#F3F6FF}
+.cdisc{background:#E8FBF1;border:1.5px solid var(--heat);border-radius:12px;padding:10px 12px;font-size:13px;margin-bottom:10px}
+
+.wall{position:relative;height:clamp(560px,86vh,780px);background:#0A0D14;overflow:hidden}
+.wg{position:absolute;inset:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:4px}
+.wg video{width:100%;height:100%;min-height:0;object-fit:cover;background:#EEEEEC}
+.wov{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;background:rgba(10,13,20,.5);padding:20px}
+.wov .wsoon{margin:22px 0 0;font-size:clamp(14px,2vw,22px);font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#fff}
+.wov h1.wlogo{margin:0;line-height:0}.wov h1.wlogo img{width:clamp(260px,46vw,640px);height:auto;display:block}
+.wov h1{font-family:'Krona One',sans-serif;font-size:clamp(64px,15vw,170px);letter-spacing:.04em;line-height:1;margin:10px 0 0}
+.wov .sub{max-width:44ch;margin:18px 0 28px;font-size:clamp(15px,2vw,20px);color:#fff}
+.wov .row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.btn.wl{background:transparent;color:#fff;border-color:#fff}
+@media(max-width:700px){.wall{height:auto}.wg{position:relative;inset:auto;grid-template-columns:repeat(2,1fr);grid-template-rows:none}.wg video{height:auto;aspect-ratio:4/5}.wov{position:absolute;inset:0}}
+.was{color:var(--mute);text-decoration:line-through;font-weight:400;font-size:.85em}
+.off{background:#E8FBF1;color:#0E7A47;border-radius:99px;padding:2px 8px;font-size:12px;font-weight:700}
+.pw{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}.pw b{font-size:17px}
+.sv{color:#0E7A47;font-size:13px;margin:0 0 8px;min-height:0}
+.scr{background:var(--night)}
+.scr small{display:block;font-size:13px;margin-top:6px;font-family:'Hanken Grotesk',sans-serif}
+</style>
+</head>
+<body>
+
+<div class="ann up" id="ann"></div>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#home" aria-label="MUUS"><img src="a/logo-w.png" alt="MUUS" width="113" height="22"></a>
+  <nav class="main" id="nav" aria-label="Main"></nav>
+  <div class="tools">
+    <div class="lang" role="group" aria-label="Language"><button id="l-ka" aria-pressed="true">KA</button><button id="l-en" aria-pressed="false">EN</button></div>
+    <button class="cartbtn" id="openCart" aria-label="Cart"><span id="cartLbl"></span><b id="cartCount">0</b></button>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg width="18" height="14" viewBox="0 0 18 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path id="bgA" d="M1 1.5h16M1 7h16M1 12.5h16"/></svg></button>
+  </div>
+</div></header>
+
+<main id="app"></main>
+
+<footer><div class="wrap" id="foot"></div></footer>
+
+<div class="pu" id="pu" role="dialog" aria-modal="true" aria-labelledby="puT"><div class="box"><button class="x" id="puX" aria-label="Close">&times;</button><div id="puB"></div></div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+/* ================= DATA ================= */
+/* Prices come from the public Google Sheet below (read on every visit).
+   The numbers here are the fallback when the sheet cannot be read. */
+var PRICE_SHEET="https://docs.google.com/spreadsheets/d/1CpWSGxC8pYQhh46yHX6j3GNU6BBnheuGwbgwN9unz-4/export?format=csv";
+var PRICE=60,REG=80,SUN=70,PROMO_END="2026-12-31";
+function promoOn(){return Date.now()<=new Date(PROMO_END+"T23:59:59+04:00").getTime()}
+function rg(p){return p&&p.reg||REG}
+function ep(p){return promoOn()?(p&&p.price||PRICE):rg(p)}
+function pct(now,reg){return reg>now?Math.round((reg-now)/reg*100):0}
+function offHTML(p){var o=pct(ep(p),rg(p));return o?'<span class="off">\u2212'+o+'%</span>':''}
+function prHTML(p){var o=pct(ep(p),rg(p));return '<span class="pw">'+(o?'<s class="was">'+fmt(rg(p))+'</s> ':'')+'<b>'+fmt(ep(p))+'</b> '+offHTML(p)+'</span>'}
+var MON={ka:["იანვრამდე","თებერვლამდე","მარტამდე","აპრილამდე","მაისამდე","ივნისამდე","ივლისამდე","აგვისტომდე","სექტემბრამდე","ოქტომბრამდე","ნოემბრამდე","დეკემბრამდე"],en:["January","February","March","April","May","June","July","August","September","October","November","December"]};
+function feeTxt(k){var f=FEES[k];return f?fmt(f):(lang==="ka"?"უფასო":"free")}
+function tokens(){var d=PROMO_END.split("-"),day=+d[2],m=+d[1]-1;return{price:fmt(PRICE),reg:fmt(REG),pct:pct(PRICE,REG),sun:fmt(SUN),
+ until:lang==="ka"?day+" "+MON.ka[m]:"until "+day+" "+MON.en[m],f_metro:feeTxt("metro"),f_courier:feeTxt("courier"),f_post:feeTxt("post")}}
+function tok(v){if(typeof v==="string"){if(v.indexOf("{")<0)return v;var T=tokens();return v.replace(/\{(\w+)\}/g,function(m,k){return T[k]!==undefined?T[k]:m})}if(Array.isArray(v))return v.map(tok);return v}
+/* Read the sheet. Only numbers and one date are taken from it, never HTML. */
+function num(x){var m=/(\d+(?:[.,]\d+)?)/.exec(String(x||""));return m?parseFloat(m[1].replace(",",".")):null}
+function csvRows(t){var R=[],r=[],c="",q=false;for(var i=0;i<t.length;i++){var ch=t[i];if(q){if(ch==='"'){if(t[i+1]==='"'){c+='"';i++}else q=false}else c+=ch}else if(ch==='"')q=true;else if(ch===","){r.push(c);c=""}else if(ch==="\n"){r.push(c);R.push(r);r=[];c=""}else if(ch!=="\r")c+=ch}r.push(c);R.push(r);return R}
+function applyPrices(R){
+ var ok=function(n,min){return n!==null&&n>=min&&n<10000},out={models:{},fees:{}};
+ R.forEach(function(r){var a=(r[0]||"").trim(),v=num(r[1]),d=/(\d{4}-\d{2}-\d{2})/.exec(a);
+  if(/აქციის ფასი/.test(a)&&ok(v,1)){out.price=v;if(d)out.end=d[1]}
+  else if(/ბალაკლავ.*ჩვეულებრივი ფასი/.test(a)&&ok(v,1))out.reg=v;
+  else if(/სათვალ.*ფასი/.test(a)&&ok(v,1))out.sun=v;
+  var nm=a.split(" (")[0],now=num(r[2]),reg=num(r[3]);
+  if(nm&&ok(now,1))out.models[nm]={price:now,reg:ok(reg,1)?reg:now};
+  var dl=(r[5]||"").trim(),f=num(r[6]);
+  if(dl&&ok(f,0)){if(/მეტრო/.test(dl))out.fees.metro=f;else if(/კურიერ/.test(dl))out.fees.courier=f;else if(/ფოსტ/.test(dl))out.fees.post=f}});
+ return out}
+function usePrices(o){
+ if(!o)return;if(o.price)PRICE=o.price;if(o.reg)REG=o.reg;if(o.end)PROMO_END=o.end;if(o.sun)SUN=o.sun;
+ if(o.models&&o.models["მზის სათვალე"])SUN=o.models["მზის სათვალე"].price;
+ P.forEach(function(p){var m=o.models&&o.models[p.ka];p.price=m?m.price:0;p.reg=m?m.reg:0});
+ for(var k in o.fees)FEES[k]=o.fees[k]}
+function loadPrices(done){
+ var c=null;try{c=JSON.parse(localStorage.getItem("muusPrices")||"null")}catch(e){}
+ if(c)usePrices(c);
+ var fin=false,end=function(ch){if(fin)return;fin=true;done(ch)};setTimeout(function(){end(false)},5000);
+ if(!window.fetch)return end(false);
+ fetch(PRICE_SHEET,{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){
+  var o=applyPrices(csvRows(t));if(!o.price&&!Object.keys(o.models).length)throw 0;
+  var ch=JSON.stringify(o)!==JSON.stringify(c);try{localStorage.setItem("muusPrices",JSON.stringify(o))}catch(e){}usePrices(o);
+  if(fin){if(ch){chrome();render(true)}}else end(ch)}).catch(function(){end(false)})}
+var P=[
+{s:"goderdzi",lt:1,rc:"#15161A",r:"goderdzi",rp:"45% 50%",ka:"გოდერძი",en:"Goderdzi",a:"#15161A",b:"#8A8F98",elev:2025,tone:"dark",
+ place:{ka:"გოდერძის უღელტეხილი, აჭარა",en:"Goderdzi Pass, Adjara"},
+ why:{ka:"გოდერძი უღელტეხილი (2,025 მ ზღვის დონიდან) და სამთო-სათხილამურო კურორტია აჭარაში, არსიანის ქედზე (საბაზო ზონა დაახლოებით 1,700 მ-დან). მუქი, მკაცრი გრაფიტისფერი ელფერი უღელტეხილის ცივ, ქარიან და მტკიცე ხასიათს ეხმიანება, რომელიც სითბოსთან ერთად ნელ-ნელა ცოცხლდება.",en:"Goderdzi is a high mountain pass (2,025 m above sea level) and ski resort in Adjara, on the Arsiani Range (base zone around 1,700 m). Its deep charcoal-graphite tone reflects the cool, windswept, grounded character of the pass as heat activates subtle tonal shifts."},
+ desc:{ka:"MUUS „გოდერძი“ — მინიმალისტური, მუქი გრაფიტისფერი თერმოქრომული ბალაკლავა. ელასტიკური ქსოვილი და მარცხენა საფეთქელზე MUUS-ის ლოგო შექმნილია სრიალის, მთისა და ყოველდღიური ცივი ამინდისთვის.",en:"MUUS \"Goderdzi\" is a sleek thermochromic balaclava in dark graphite. Designed with flexible fabric and the MUUS temple logo for skiing, mountain outings, and crisp winter days."}},
+{s:"hatsvali",lt:1,rc:"#2F80D0",x:["base"],r:"hatsvali",rp:"48% 50%",ka:"ჰაწვალი",en:"Hatsvali",a:"#9DB3C8",b:"#4A5568",elev:2348,tone:"dark",
+ place:{ka:"ჰაწვალი, ზემო სვანეთი",en:"Hatsvali, Upper Svaneti"},
+ why:{ka:"ჰაწვალი ცნობილი სათხილამურო კურორტია ზემო სვანეთში, მესტიასთან ახლოს, რომლის სიმაღლე ზღვის დონიდან დაახლოებით 1,868 მ-დან 2,348 მ-მდე აღწევს. ნაცრისფერ-ვერცხლისფერი გარდამავალი ტონები ზუსტად გადმოსცემს ჰაწვალის ფერდობებისა და წიწვოვანი ტყის ცივ, ნისლიან განწყობას.",en:"Hatsvali is a well-known ski resort in Upper Svaneti near Mestia, reaching from roughly 1,868 m to 2,348 m above sea level. Its misty silver-grey transitions echo the cool, fog-kissed slopes and pine forest atmosphere of Hatsvali."},
+ desc:{ka:"MUUS „ჰაწვალი“ — ნაცრისფერ-ვერცხლისფერი თერმოქრომული ბალაკლავა სვანური ფერდობების შთაგონებით. კომფორტული მორგება და თერმული ფერის ცვლილება ტრასაზეც და ქალაქშიც.",en:"MUUS \"Hatsvali\" is a smoky silver-grey thermochromic balaclava inspired by Svaneti slopes. Built with comfortable stretch and heat-responsive shading for runs and everyday wear."}},
+{s:"tetnuldi",rc:"#5EE08F",x:["hot"],r:"tetnuldi",rp:"34% 50%",ka:"თეთნულდი",en:"Tetnuldi",a:"#2A7FB8",b:"#5EE08F",elev:4858,tone:"bright",
+ place:{ka:"თეთნულდი, სვანეთი",en:"Tetnuldi, Svaneti"},
+ why:{ka:"თეთნულდი კავკასიონის ერთ-ერთი უმაღლესი და ყველაზე ცნობილი მწვერვალი (4,858 მ ზღვის დონიდან) და მაღალმთიანი სათხილამურო არეალია სვანეთში. მკვეთრი ლურჯიდან მწვანე-ფირუზისფერში გადასვლა ცივი მყინვარისა და სითბოს კონტრასტს ასახავს.",en:"Tetnuldi is a prominent peak in the Caucasus in Svaneti rising to 4,858 m above sea level, alongside a high-altitude ski area. The shift from deep blue to vibrant green-turquoise captures the contrast between glacial cold and warmth."},
+ desc:{ka:"MUUS „თეთნულდი“ — ლურჯ-მწვანე თერმოქრომული ბალაკლავა მაღალმთიანი ენერგიით. ერგონომიული ჭრილი, სუნთქვადი ქსოვილი და სითბოსთან ერთად მოძრავი ფერთა პალიტრა.",en:"MUUS \"Tetnuldi\" is a blue-to-green thermochromic balaclava with high-alpine energy. Features an ergonomic fit, breathable fabric, and color shifts that react to warmth."}},
+{s:"mitarbi",rc:"#D6E86A",r:"mitarbi",rp:"52% 50%",ka:"მიტარბი",en:"Mitarbi",a:"#6F7A62",b:"#D6E86A",elev:1700,tone:"dark",
+ place:{ka:"მიტარბი, ბაკურიანი",en:"Mitarbi, Bakuriani"},
+ why:{ka:"მიტარბი სამთო-სათხილამურო ზონა და ტრასებია ბაკურიანის მიმდებარედ, სამცხე-ჯავახეთში (ბაკურიანის ზონა დაახლოებით 1,700 მ სიმაღლეზეა). ხაკისფერ-მომწვანო და მზიანი ყვითელი ტონების გადასვლა მთის ბუნებრივ ფერდობებსა და სრიალის სეზონის ენერგიას უკავშირდება.",en:"Mitarbi is a ski slope zone near Bakuriani in Samtskhe-Javakheti (with Bakuriani sitting around 1,700 m elevation). Its olive-khaki and warm yellow-green shifts connect to natural mountain terrain and active ski runs."},
+ desc:{ka:"MUUS „მიტარბი“ — ხაკისფერ-მწვანე-ყვითელი თერმოქრომული ბალაკლავა ტყისა და ტრასის განწყობით. რბილი ტექსტურა აქტიური მოძრაობისთვის.",en:"MUUS \"Mitarbi\" is an olive-khaki and yellow-green thermochromic balaclava with a slope-ready feel. Soft texture built for active movement."}},
+{s:"soliko",rc:"#D9622C",r:"soliko",ka:"სოლიკო",en:"Soliko",a:"#D9622C",b:"#FFD23A",elev:2200,tone:"bright",
+ place:{ka:"სოლიკო, გუდაური",en:"Soliko, Gudauri"},
+ why:{ka:"სოლიკო ცნობილი სათხილამურო ტრასა და საბაგიროს მიმართულებაა გუდაურში (კურორტი გუდაური დაახლოებით 2,200 მ-დან მაღალ მონაკვეთებამდე, ~3,200 მ-მდე). თბილი ნარინჯისფერ-ყვითელი გადასვლა მზიან თოვლზე სწრაფი დაშვებისა და სითბოს იმპულსს ჰგავს.",en:"Soliko is a well-known ski slope and lift line in Gudauri (where resort elevations span roughly from ~2,200 m up toward ~3,200 m). Its warm orange-yellow transition mirrors sunny snow and fast downhill energy."},
+ desc:{ka:"MUUS „სოლიკო“ — ნარინჯისფერ-ყვითელი თერმოქრომული ბალაკლავა მათთვის, ვისაც თვალშისაცემი და თბილი ფერები უყვარს. კომფორტული ჭრილი თხილამურისა და სნოუბორდისთვის.",en:"MUUS \"Soliko\" is an orange-yellow thermochromic balaclava for riders who want bold warmth. Comfortable cut tailored for skiing and snowboarding."}},
+{s:"kokhta",nd:1,rc:"#E8497D",r:"kokhta",rp:"20% 50%",ka:"კოხტა",en:"Kokhta",a:"#D83A6E",b:"#F6E6EE",elev:2155,tone:"bright",
+ place:{ka:"კოხტაგორა, ბაკურიანი",en:"Kokhtagora, Bakuriani"},
+ why:{ka:"კოხტა (კოხტაგორა) ისტორიული მთა და სათხილამურო ზონაა ბაკურიანში, თრიალეთის ქედზე, სიმაღლით 2,155 მ ზღვის დონიდან. ვარდისფერ-ჟოლოსფერი და თეთრი გადასვლა მსუბუქ, ენერგიულ და გამორჩეულ ზამთრის სტილს ქმნის.",en:"Kokhta (Kokhtagora) is a historic mountain and ski area in Bakuriani on the Trialeti Range, rising to 2,155 m above sea level. Its rose-pink and white blend brings a lively, distinct winter look."},
+ desc:{ka:"MUUS „კოხტა“ — ვარდისფერ-თეთრი თერმოქრომული ბალაკლავა თამამი ვიზუალური ხასიათით. მსუბუქი და ელასტიკური ქსოვილი კომფორტულად ეკვრის სახესა და ყელს.",en:"MUUS \"Kokhta\" is a rose-pink and white thermochromic balaclava with a vivid look. Lightweight stretch fabric fits smoothly over head and neck."}},
+{s:"didveli",rc:"#EE5D93",r:"bakuriani",rp:"40% 50%",ka:"დიდველი",en:"Didveli",a:"#6B1E33",b:"#EE5D93",elev:1700,tone:"bright",
+ place:{ka:"დიდველი, ბაკურიანი",en:"Didveli, Bakuriani"},
+ why:{ka:"დიდველი ბაკურიანის ერთ-ერთი ყველაზე ცნობილი სასრიალო მთა და ტრასების კომპლექსია (დაბა ბაკურიანი დაახლოებით 1,700 მ სიმაღლეზეა). ღრმა ბორდოსფერ-ალუბლისფერი ელფერი კლასიკურ, მდიდარ ზამთრის სეზონს უკავშირდება.",en:"Didveli is one of Bakuriani's flagship ski mountains and slope complexes (with Bakuriani town around 1,700 m elevation). Deep burgundy-berry tones match a classic, rich winter season feel."},
+ desc:{ka:"MUUS „დიდველი“ — ბორდოსფერი თერმოქრომული ბალაკლავა ღრმა და გამოკვეთილი ტონებით. სითბოზე მგრძნობიარე ფერთა გარდასახვა.",en:"MUUS \"Didveli\" is a burgundy thermochromic balaclava with rich, defined tones. Heat-reactive color shifts."}},
+{s:"shdugra",nd:1,rc:"#9A82F0",r:"shdugra",rp:"50% 30%",ka:"შდუგრა",en:"Shdugra",a:"#5A3FBF",b:"#FF4FA8",elev:1660,tone:"bright",top:true,
+ place:{ka:"შდუგრა, ბეჩოს ხეობა",en:"Shdugra, Becho valley"},
+ why:{ka:"შდუგრა ცნობილი მაღალი ჩანჩქერი და მთის ხეობაა სვანეთში (ბეჩოს ხეობა / მაზერის მიმართულებით, დაახლოებით 1,660 მ-დან ზემოთ, ხოლო ჩანჩქერის ვარდნა 200 მ-ს აღემატება). იისფერ-ვარდისფერი კონტრასტული გადასვლა ყველაზე დრამატულ და ექსპრესიულ მოდელს შეესაბამება.",en:"Shdugra is a famous waterfall and mountain valley landmark in Svaneti (accessed via the Becho valley / Mestia area from roughly 1,660 m upward, with a waterfall drop exceeding 200 m). Its vivid violet-and-pink contrast fits the most expressive model in the lineup."},
+ desc:{ka:"MUUS „შდუგრა“ — იისფერ-ვარდისფერი თერმოქრომული ბალაკლავა კონტრასტული გარდასახვით. შექმნილია მათთვის, ვისაც გამორჩეული, დინამიკური ვიზუალი სურს.",en:"MUUS \"Shdugra\" is a violet-and-pink thermochromic balaclava with a bold shift. Made for those who want a standout, dynamic look."}}
+];
+var G=[
+{p:{ka:"დედამიწა",en:"Earth"},n:{ka:"შავი ჩარჩო, ლურჯი ვერცხლისწყალი",en:"Black frame, blue mercury"}},
+{p:{ka:"პლუტონი",en:"Pluto"},n:{ka:"შავი ჩარჩო, შავი ლინზა",en:"Black frame, black lens"}},
+{p:{ka:"ვენერა",en:"Venus"},n:{ka:"ვერცხლისფერი ჩარჩო, ვარდისფერი ვერცხლისწყალი",en:"Silver frame, rose mercury"}},
+{p:{ka:"მარსი",en:"Mars"},n:{ka:"განმეტალი ჩარჩო, წითელ-ნარინჯისფერი ლინზა",en:"Gunmetal frame, fire-red mercury"}},
+{p:{ka:"იუპიტერი",en:"Jupiter"},n:{ka:"განმეტალი და ოქროსფერი ჩარჩო, ცეცხლისფერი ლინზა",en:"Gunmetal and gold frame, fire mercury"}},
+{p:{ka:"სატურნი",en:"Saturn"},n:{ka:"განმეტალი და ოქროსფერი ჩარჩო, ოქროსფერი ლინზა",en:"Gunmetal and gold frame, gold tint"}},
+{p:{ka:"მერკური",en:"Mercury"},n:{ka:"განმეტალი და ოქროსფერი ჩარჩო, შავი ლინზა",en:"Gunmetal and gold frame, black lens"}},
+{p:{ka:"ნეპტუნი",en:"Neptune"},n:{ka:"ვერცხლისფერი ჩარჩო, ლურჯი ვერცხლისწყალი",en:"Silver frame, blue mercury"}},
+{p:{ka:"ურანი",en:"Uranus"},n:{ka:"ვერცხლისფერი ჩარჩო, ყინულისფერი ლინზა",en:"Silver frame, ice-blue mercury"}}
+];
+var SM=[{n:{ka:"გოლდი",en:"Gold"},i:[1,2]},{n:{ka:"სმაილი",en:"Smile"},i:[3,4]},{n:{ka:"კლასიკი",en:"Classic"},i:[5,6]},{n:{ka:"ჯოკერი",en:"Joker"},i:[8,7]}];
+
+var S={
+ nav_home:{ka:"მთავარი",en:"Home"},cont:{ka:"შოპინგის გაგრძელება",en:"Continue shopping"},nav_shop:{ka:"ბალაკლავები",en:"Balaclavas"},nav_smile:{ka:"ლეგო მასკა",en:"LEGO mask"},nav_sun:{ka:"სათვალეები",en:"Sunglasses"},nav_story:{ka:"ჩვენ შესახებ",en:"About us"},nav_contact:{ka:"კონტაქტი",en:"Contact"},
+ cart:{ka:"კალათა",en:"Cart"},
+ ann:{ka:["MUUS-ის სეზონი მოდის","−{pct}% {until}"],en:["MUUS season is coming","−{pct}% {until}"]},
+ h_eye:{ka:"თერმოქრომული ბალაკლავა",en:"Thermochromic balaclava"},
+ h_sub:{ka:"ქსოვილი სხეულის სითბოზე ფერს იცვლის. რვა ბალაკლავა — თითოეული საქართველოს ერთ მთას ეძღვნება.",en:"The fabric changes color with your body heat. Eight balaclavas, each named after a Georgian mountain."},
+ h_c1:{ka:"ყველა პროდუქტი",en:"Shop all"},h_c2:{ka:"დროპის სია",en:"Join the drop list"},
+ band_t:{ka:"რვა მთა. რვა ფერი.",en:"Eight mountains. Eight colors."},band_s:{ka:"სიცივეში ერთი ფერი, სითბოში — სხვა.",en:"One color in the cold, another in the heat."},
+ cat:{ka:["ბალაკლავები","სათვალეები","ლეგო მასკა"],en:["Balaclavas","Sunglasses","LEGO mask"]},live:{ka:"ახლა",en:"Now"},soon:{ka:"მალე",en:"Soon"},
+ trust:{ka:[["თერმოქრომული ქსოვილი","ფერი სითბოზე იცვლება"],["უფასო ჩაბარება","მეტროსთან"],["ლოგო თბილისში","ამოქარგულია"],["ლაუნჩის ფასი {price}","მოგვიანებით გაიზრდება"]],en:[["Thermochromic fabric","Color shifts with heat"],["Free handover","at a metro station"],["Logo embroidered","in Tbilisi"],["Launch price {price}","Goes up later"]]},
+ start:{ka:"დაიწყე აქედან",en:"Start here."},start_s:{ka:"მომხმარებლების ფავორიტი ფერები",en:"Customer favorite colors"},see_all:{ka:"ყველას ნახვა",en:"See all"},
+ m2:"MUUS season is coming",
+ st_eye:{ka:"სახელის შესახებ",en:"About the name"},st_t:{ka:"<img class=\"hl\" src=\"a/logo-k.png\" alt=\"MUUS\"> სვანურად თოვლს ნიშნავს.",en:"<img class=\"hl\" src=\"a/logo-k.png\" alt=\"MUUS\"> means snow in Svan."},st_p:{ka:"სახელი მომდინარეობს სვანური სიტყვიდან და ასო M-ის ფორმა უშბის სილუეტს იმეორებს. MUUS არის ალპური სპორტისა და ქუჩის სტილის ბრენდი.",en:"The name comes from the Svan word, and the M echoes the silhouette of Mount Ushba. MUUS is an alpine sport and streetwear brand."},
+ stats:{ka:[["8","მთა, 8 ფერი"],["4 858 მ","თეთნულდი, კოლექციაში ყველაზე მაღალი"],["1","სიტყვა: თოვლი"]],en:[["8","Mountains, 8 colors"],["4,858 m","Tetnuldi, highest in the collection"],["1","Word: snow"]]},
+ motion:{ka:"მოძრაობაში",en:"In motion."},motion_s:{ka:"როგორ იცვლის ფერს ყოველი მოდელი.",en:"How each model shifts color."},
+ ba_t:{ka:"ცივიდან თბილამდე",en:"Cold to warm."},ba_s:{ka:"გადაწიე და ნახე თეთნულდი სითბოში.",en:"Drag to see Tetnuldi in the heat."},cold:{ka:"ცივი",en:"Cold"},warm:{ka:"თბილი",en:"Warm"},
+ sun_t:{ka:"სპორტული სათვალეები",en:"Sports sunglasses"},sun_s:{ka:"გაყიდვაში მალე",en:"On sale soon"},
+ drop_t:{ka:"შემოგვიერთდი",en:"Join us"},drop_s:{ka:"პირველმა გაიგე ჩვენი სიახლეების შესახებ და მიიღე ფასდაკლების კოდები.",en:"Be the first to hear our news and get discount codes."},drop_b:{ka:"გაგზავნა",en:"Send"},drop_ok:{ka:"მადლობა! ეს პროტოტიპია, ელფოსტა არ შეინახა.",en:"Thanks! This is a prototype, the email was not saved."},
+ shop_t:{ka:"ყველა პროდუქტი",en:"All products"},shop_s:{ka:"რვა თერმოქრომული ბალაკლავა, რომელიც სითბოსთან ერთად იცვლის ფერს.",en:"Eight thermochromic balaclavas that change color with heat."},
+ items:{ka:"პროდუქტი",en:"products"},sort:{ka:"დალაგება",en:"Sort by"},s_feat:{ka:"რჩეული",en:"Featured"},s_name:{ka:"სახელი A–Z",en:"Name A–Z"},s_elev:{ka:"სიმაღლე, მაღლიდან დაბლა",en:"Elevation, high to low"},
+ launch:{ka:"MUUS-ის პირველი მომხმარებლებისთვის {pct}%-იანი ფასდაკლება მოქმედებს {until}. შემდეგ ფასი ისევ {reg} გახდება.",en:"{pct}% off for the first MUUS customers {until}. After that the price goes back to {reg}."},top:{ka:"ყველაზე პოპულარული",en:"Most liked"},add:{ka:"კალათაში",en:"Add to cart"},
+ smile_t:{ka:"ლეგოს სერია",en:"LEGO series"},smile_s:{ka:"მალე. თბილი ფლისის ბალაკლავები ხასიათით.",en:"Coming soon. Fleece balaclavas with attitude."},
+ crumb_home:{ka:"მთავარი",en:"Home"},
+ g_cold:{ka:"ცივი",en:"Cold"},g_warm:{ka:"თბილი",en:"Warm"},
+ p_about:{ka:"სახელის შესახებ",en:"About the name"},p_det:{ka:"დეტალები",en:"Details"},p_del:{ka:"მიწოდება",en:"Delivery"},
+ p_det_t:{ka:"ერთი ზოგადი ზომა, უნისექსი. თერმორეაქტიული ქსოვილი (92% პოლიესტერი, 8% სპანდექსი).",en:"One general size, unisex. Heat-reactive fabric (92% polyester, 8% spandex)."},
+ p_del_t:{ka:"<ul><li><b>თბილისი, მეტროსთან ჩაბარება:</b> {f_metro}, 4–6 სამუშაო დღე.</li><li><b>თბილისი, კურიერი მისამართზე:</b> {f_courier}, 4–6 სამუშაო დღე.</li><li><b>თბილისის გარეთ, საქართველოს ფოსტა:</b> {f_post}, 7–10 სამუშაო დღე. ამანათი იგზავნება შენთვის სასურველ ფოსტაში და იქიდან იღებ.</li></ul>",en:"<ul><li><b>Tbilisi, handover at a metro station:</b> {f_metro}, 4–6 working days.</li><li><b>Tbilisi, courier to your address:</b> {f_courier}, 4–6 working days.</li><li><b>Outside Tbilisi, Georgian Post:</b> {f_post}, 7–10 working days. The parcel is sent to the post office you choose and you collect it there.</li></ul>"},
+ more:{ka:"სხვა მოდელები",en:"More models"},elev:{ka:"სიმაღლე ზღვის დონიდან",en:"Elevation"},
+ sun_page_t:{ka:"სათვალეები",en:"Sunglasses"},sun_page_s:{ka:"ახალი პროდუქტი. გაყიდვაში მოგვიანებით, ფასი ჯერ არ არის დადგენილი.",en:"A new product. On sale later, price not set yet."},
+ notify:{ka:"მაცნობე",en:"Notify me"},notify_ok:{ka:"დაემატა სიაში (პროტოტიპი)",en:"Added to the list (prototype)"},tba:{ka:"ფასი მალე",en:"Price soon"},
+ mts_t:{ka:"სახელები მთებიდან",en:"Names from the mountains."},mts_s:{ka:"ყოველი ბალაკლავა საქართველოს ერთ ადგილს ეძღვნება.",en:"Every balaclava is named after one place in Georgia."},
+ mat_t:{ka:"ბალაკლავის ქსოვილი",en:"Balaclava fabric"},mat_p:{ka:"ბალაკლავა შიგნიდან რბილი ფლისით არის დათბილული, რაც სიცივეში სითბოსა და კომფორტს გინარჩუნებს. გარე ფენაში თერმოქრომული პიგმენტი მიკროსკოპულ კაფსულებშია მოთავსებული: 25–30 °C-ზე კაფსულები გამჭვირვალე ხდება და ქვეშ დამალული ფერი ჩნდება. ფერის შეცვლა შეუძლია შენს შეხებას, სუნთქვას, მზის სხივებს ან თბილ წყალს. გაციების შემდეგ ქსოვილი საწყის ფერს უბრუნდება — ყოველი ტარება ახალ ნახატს ქმნის.",en:"The balaclava is lined with soft fleece on the inside, which keeps you warm and comfortable in the cold. In the outer layer, the thermochromic pigment sits in microscopic capsules: between 25 and 30 °C the capsules turn clear and the color hidden underneath shows through. Your touch, your breath, sunlight or warm water can switch it. After cooling, the fabric returns to its first color — every wear draws a new pattern."},
+ mat_faq:{ka:[["მუშაობს თუ არა ზაფხულში?","დიახ, თუმცა სხვანაირად. 30 °C-ს ზემოთ ქსოვილი ძირითადად თბილ ფერს ინარჩუნებს, ხოლო ჩრდილში, ქარში ან გრილ წყალთან შეხებისას ისევ საწყის ფერს უბრუნდება."],["რამდენ ხანს გრძელდება ეფექტი?","ფერის ცვლილება ყოველი ტარებისას მეორდება. მზის პირდაპირი სხივები, ცხელი წყალი და მაღალი ტემპერატურა თერმოქრომული პიგმენტების ეფექტს თანდათან ასუსტებს. თუ ბალაკლავას მზის პირდაპირ სხივებს მოარიდებ, ეფექტი ბევრად დიდხანს შენარჩუნდება."],["რატომ უნდა გავწმინდო ლოკალურად?","სარეცხ მანქანაში რეცხვა, ცხელი წყალი, დაუთოება და საშრობში გაშრობა ფერის შემცვლელ ფენას აზიანებს. დალაქავებული ადგილი ფრთხილად გაწმინდე ცოტა წყლითა და რბილი საპნით, შემდეგ კი ჰაერზე გააშრე."],["ადვილია სუნთქვა?","დიახ. ქსოვილი მსუბუქი და სუნთქვადია. სუნთქვისას ის პირის არეში სწრაფად თბება, ამიტომ ფერი ხშირად პირველად სწორედ აქ იცვლება."]],
+  en:[["Does it work in summer?","Yes, but differently. Above 30 °C the fabric stays mostly in its warm color. In shade, wind or near cool water it switches back."],["How long does the effect last?","The change repeats every time you wear it. Strong sun, hot water and high heat slowly wear the color-changing pigments down. Store it out of direct sunlight to keep the effect strong for longer."],["Why spot clean only?","Machine washing, hot water, ironing and the dryer damage the color-changing layer. Gently dab any marks with a little water and mild soap, then air dry."],["Is it easy to breathe?","Yes. The jersey is thin and breathable. Your breath warms the fabric in front of your mouth, so the color often changes there first."]]},
+ p_size:{ka:"ზომა",en:"Size"},p_size_t:{ka:"ერთი ზოგადი ზომა. ელასტიკური ქსოვილი სხეულს მიყვება.",en:"One general size. The stretch fabric follows your shape."},up_t:{ka:"შეიძლება მოგეწონოს",en:"You may also like"},p_care:{ka:"მოვლა",en:"Care"},p_care_t:{ka:"მხოლოდ ლაქობრივი წმენდა: ლაქებს ფრთხილად შეახე ცოტა წყალი და რბილი საპონი, შემდეგ ჰაერზე გააშრე. თავი აარიდე დალბობას, ცხელ წყალს და საშრობს, ეს ფერის შემცვლელ ფენას იცავს. შეინახე პირდაპირი მზისგან მოშორებით, რომ ფერის ცვლილება უფრო დიდხანს შეგრჩეს.",en:"Spot clean only: gently dab any marks with a little water and mild soap, then air dry. Avoid soaking, hot water and tumble drying, which protects the color-changing layer. Store out of direct sunlight to keep the color change strong for longer."},
+ co_t:{ka:"კონტაქტი",en:"Contact"},co_s:{ka:"მოგვწერე კითხვა. გვიპოვე Instagram-ზე: @muus.ge.",en:"Send us a question. We are on Instagram at @muus.ge."},
+ f_name:{ka:"სახელი",en:"Name"},f_email:{ka:"ელფოსტა",en:"Email"},f_msg:{ka:"შეტყობინება",en:"Message"},f_send:{ka:"გაგზავნა",en:"Send"},f_ok:{ka:"მადლობა! ეს პროტოტიპია, შეტყობინება არ გაიგზავნა.",en:"Thanks! This is a prototype, the message was not sent."},
+ faq_t:{ka:"კარგია, იცოდე",en:"Good to know."},
+ nav_pp:{ka:"კონფიდენციალურობა",en:"Privacy"},pp_t:{ka:"კონფიდენციალურობის პოლიტიკა",en:"Privacy policy"},
+ pp_body:{ka:"<p class=\"upd\">ბოლო განახლება: 2026 წლის 18 დეკემბერი</p><p>ეს გვერდი აგიხსნის, რა მონაცემებს აგროვებს MUUS საიტზე muus.ge, რისთვის იყენებს მათ და როგორ შეგიძლია მათი მართვა.</p><h2>1. ვინ ვართ</h2><p>MUUS ალპური სპორტისა და ქუჩის სტილის ბრენდია თბილისიდან.{legal} შენს მონაცემებზე პასუხისმგებელი ვართ ჩვენ. დაგვიკავშირდი: <a href=\"mailto:official.muus@gmail.com\">official.muus@gmail.com</a>.</p><h2>2. რა მონაცემებს ვაგროვებთ</h2><ul><li><b>სიახლეების და შეტყობინების ფორმები</b> („შემოგვიერთდი“, ფასდაკლების ფანჯარა, „მაცნობე“): ელფოსტა, სახელი და ტელეფონი, თუ მიუთითე. ასევე ვინახავთ თარიღს, საიტის ენას და გვერდს, საიდანაც ფორმა გამოგზავნე.</li><li><b>შეკვეთა</b>: სახელი, ტელეფონი, ელფოსტა (არასავალდებულო) და მიწოდების ადგილი (მეტროს სადგური, მისამართი ან ქალაქი). საიტი ამ მონაცემებს არ ინახავს. ისინი შეკვეთის ტექსტში ჩაიწერება, რომელსაც შენ თავად გვიგზავნი WhatsApp-ით, Instagram-ით ან Messenger-ით.</li><li><b>შენს ბრაუზერში</b> ინახება კალათა, შეკვეთის ნომერი, ფასების ასლი და ის, რომ ფასდაკლების ფანჯარა უკვე ნახე. ეს ინფორმაცია ჩვენთან არ იგზავნება. სარეკლამო და თვალთვალის cookie-ებს არ ვიყენებთ.</li></ul><h2>3. რისთვის ვიყენებთ</h2><ul><li>შენი თანხმობით: გაყიდვების დაწყების, ახალი პროდუქტების და ფასდაკლებების შესახებ შეტყობინებისთვის ელფოსტით ან SMS-ით.</li><li>შენი შეკვეთის დასადასტურებლად, გადახდის ინსტრუქციის გამოსაგზავნად და პროდუქტის მოსაწოდებლად.</li></ul><h2>4. სად ინახება და ვინ ხედავს</h2><p>ფორმებიდან მიღებული მონაცემები Google Sheets-ის დახურულ ცხრილში ინახება (Google LLC). Google-ის სერვერები შეიძლება საქართველოს გარეთ, მათ შორის აშშ-ში მდებარეობდეს. ცხრილზე წვდომა მხოლოდ MUUS-ის გუნდს აქვს.</p><p>მონაცემებს არავის ვყიდით. მიწოდებისთვის აუცილებელ ინფორმაციას (სახელი, ტელეფონი, მისამართი) ვუზიარებთ მხოლოდ კურიერს ან საქართველოს ფოსტას.</p><h2>5. რამდენ ხანს ვინახავთ</h2><ul><li>სიახლეების მონაცემებს ვინახავთ, სანამ თანხმობას არ გააუქმებ, მაგრამ არაუმეტეს 2 წლისა ბოლო კონტაქტიდან.</li><li>შეკვეთის მონაცემებს ვინახავთ იმდენ ხანს, რამდენიც შეკვეთის შესრულებას სჭირდება და რამდენსაც კანონი გვავალდებულებს (მაგალითად, ბუღალტრული აღრიცხვისთვის).</li></ul><h2>6. სხვა სერვისები საიტზე</h2><ul><li><b>Google Fonts</b>: საიტის შრიფტები Google-ის სერვერიდან იტვირთება, ამიტომ შენი ბრაუზერი Google-ს IP მისამართს უგზავნის.</li><li><b>Google Sheets</b>: საიტი პროდუქტების ფასებს ჩვენი ღია ცხრილიდან კითხულობს. ამ დროს შენი მონაცემები არ იგზავნება.</li><li><b>WhatsApp, Instagram, Messenger</b> (Meta): როცა შეკვეთის გასაგზავნად რომელიმეს ირჩევ, იმ სერვისის წესები მოქმედებს.</li></ul><h2>7. შენი უფლებები</h2><p>ნებისმიერ დროს შეგიძლია მოითხოვო, რომ:</p><ul><li>გაჩვენოთ, რა მონაცემები გვაქვს შენზე;</li><li>გავასწოროთ ან წავშალოთ ისინი;</li><li>აღარ გამოგიგზავნოთ შეტყობინებები (თანხმობის გაუქმება).</li></ul><p>მოგვწერე <a href=\"mailto:official.muus@gmail.com\">official.muus@gmail.com</a>-ზე. მოთხოვნას შევასრულებთ უმოკლეს ვადაში, არაუგვიანეს 10 სამუშაო დღისა. თუ ფიქრობ, რომ შენს უფლებებს ვარღვევთ, შეგიძლია მიმართო საქართველოს პერსონალურ მონაცემთა დაცვის სამსახურს.</p><h2>8. ცვლილებები</h2><p>ამ გვერდს შეიძლება დროდადრო განვაახლოთ. მთავარ ცვლილებებს აქვე გამოვაქვეყნებთ, განახლების თარიღთან ერთად.</p>",en:"<p class=\"upd\">Last updated: 18 December 2026</p><p>This page explains what data MUUS collects on muus.ge, why, and how you can control it.</p><h2>1. Who we are</h2><p>MUUS is an alpine sport and streetwear brand from Tbilisi, Georgia.{legal} We are responsible for your data. Contact us at <a href=\"mailto:official.muus@gmail.com\">official.muus@gmail.com</a>.</p><h2>2. What we collect</h2><ul><li><b>News and notify forms</b> (\"Join us\", the discount pop-up, \"Notify me\"): your email, and your name and phone if you give them. We also store the date, the site language and the page you sent the form from.</li><li><b>Orders</b>: name, phone, email (optional) and delivery place (metro station, address or city). The site does not store these. They go into the order text that you send us yourself on WhatsApp, Instagram or Messenger.</li><li><b>In your browser</b> we keep your cart, order number, a copy of the prices and whether you have seen the discount pop-up. This is not sent to us. We use no advertising or tracking cookies.</li></ul><h2>3. Why we use it</h2><ul><li>With your consent: to tell you by email or SMS when sales open, about new products and discounts.</li><li>To confirm your order, send you payment instructions and deliver it.</li></ul><h2>4. Where it is stored and who sees it</h2><p>Form data is stored in a private Google Sheets spreadsheet (Google LLC). Google's servers may be outside Georgia, including in the USA. Only the MUUS team can open it.</p><p>We never sell your data. We share only what delivery needs (name, phone, address) with the courier or Georgian Post.</p><h2>5. How long we keep it</h2><ul><li>News data: until you withdraw consent, and no longer than 2 years after your last contact with us.</li><li>Order data: as long as the order needs and the law requires (for example, for accounting).</li></ul><h2>6. Other services on the site</h2><ul><li><b>Google Fonts</b>: the fonts load from Google's servers, so your browser sends Google your IP address.</li><li><b>Google Sheets</b>: the site reads product prices from our public price sheet. None of your data is sent.</li><li><b>WhatsApp, Instagram, Messenger</b> (Meta): when you choose one to send your order, that service's rules apply.</li></ul><h2>7. Your rights</h2><p>At any time you can ask us to:</p><ul><li>show you the data we hold about you;</li><li>correct or delete it;</li><li>stop sending you messages (withdraw consent).</li></ul><p>Write to <a href=\"mailto:official.muus@gmail.com\">official.muus@gmail.com</a>. We will answer as soon as we can, within 10 working days. If you think we break your rights, you can complain to the Personal Data Protection Service of Georgia.</p><h2>8. Changes</h2><p>We may update this page. Important changes will be posted here with the new date.</p>"},
+ faq:{ka:[["როგორ იცვლის ფერს?","ქსოვილი სხეულის სითბოზე რეაგირებს და ფერს იცვლის. გაციების შემდეგ საწყის ფერს უბრუნდება."],["როგორ ხდება მიწოდება?","<ul><li><b>თბილისი, მეტროსთან ჩაბარება:</b> {f_metro}, 4–6 სამუშაო დღე.</li><li><b>თბილისი, კურიერი მისამართზე:</b> {f_courier}, 4–6 სამუშაო დღე.</li><li><b>თბილისის გარეთ, საქართველოს ფოსტა:</b> {f_post}, 7–10 სამუშაო დღე. ამანათი იგზავნება შენთვის სასურველ ფოსტაში და იქიდან იღებ.</li></ul>"],["რომელი ფერებია?","<ul><li><b>გოდერძი</b> (მუქი გრაფიტისფერიდან ნაცრისფერში)</li><li><b>ჰაწვალი</b> (ვერცხლისფერ-ცისფერიდან მუქ ნაცრისფერში)</li><li><b>თეთნულდი</b> (ლურჯიდან მწვანეში)</li><li><b>მიტარბი</b> (ხაკისფერ-მომწვანოდან ყვითელ-მწვანეში)</li><li><b>სოლიკო</b> (ნარინჯისფერიდან ყვითელში)</li><li><b>კოხტა</b> (ვარდისფერიდან თეთრ-ვარდისფერში)</li><li><b>დიდველი</b> (ბორდოსფერიდან ვარდისფერში)</li><li><b>შდუგრა</b> (იისფერიდან ვარდისფერში)</li></ul>"],["როგორ გადავიხდი?","გადახდა ხდება ბანკის გადარიცხვით. შეკვეთას სოციალური ქსელის ჩატით (WhatsApp, Instagram ან Messenger) გამოგვიგზავნი, ანგარიშის ნომერს კი პირად შეტყობინებაში მოგწერთ. დეტალურ ინსტრუქციას კალათის გვერდზე ნახავ."]],
+  en:[["How does the color change work?","The fabric reacts to body heat and shifts color. It returns to its first color when it cools."],["How does delivery work?","<ul><li><b>Tbilisi, handover at a metro station:</b> {f_metro}, 4–6 working days.</li><li><b>Tbilisi, courier to your address:</b> {f_courier}, 4–6 working days.</li><li><b>Outside Tbilisi, Georgian Post:</b> {f_post}, 7–10 working days. The parcel is sent to the post office you choose and you collect it there.</li></ul>"],["Which colors are there?","<ul><li><b>Goderdzi</b> (dark graphite to grey)</li><li><b>Hatsvali</b> (silver-blue to dark grey)</li><li><b>Tetnuldi</b> (blue to green)</li><li><b>Mitarbi</b> (khaki-olive to yellow-green)</li><li><b>Soliko</b> (orange to yellow)</li><li><b>Kokhta</b> (pink to white-pink)</li><li><b>Didveli</b> (burgundy to pink)</li><li><b>Shdugra</b> (violet to pink)</li></ul>"],["How do I pay?","Payment is by bank transfer. You send your order through a social media chat (WhatsApp, Instagram or Messenger) and we message you our bank account. You will find detailed instructions on the cart page."]]},
+ ft_shop:{ka:"მაღაზია",en:"Shop"},ft_info:{ka:"ინფორმაცია",en:"Info"},ft_note:{ka:"პროტოტიპი. ფოტოები და ტექსტები საბოლოო გაყიდვამდე გადამოწმდება.",en:"Prototype. Images and copy will be checked before the real sale."},
+ cart_t:{ka:"შენი კალათა",en:"Your cart"},close:{ka:"დახურვა",en:"Close"},empty:{ka:"კალათა ცარიელია.",en:"Your cart is empty."},subtotal:{ka:"ჯამი",en:"Subtotal"},delivery:{ka:"მიწოდება",en:"Delivery"},
+ ord_note:{ka:"ონლაინ გადახდა საიტზე არ ხდება. Instagram-ზე მოსაწერად: დააჭირე „ტექსტის კოპირებას“, გახსენი ჩვენი Instagram-ის ჩატი და ჩასვი დაკოპირებული ტექსტი პირად შეტყობინებაში.",en:"There is no online payment on the site. To order on Instagram: tap \"Copy text\", open our Instagram chat and paste the copied text into a direct message."},st_h:{ka:"როგორ შევუკვეთო",en:"How to order"},st_1:{ka:"აირჩიე მიწოდების სერვისი.",en:"Choose a delivery option."},st_2:{ka:"შეავსე შენი მონაცემები.",en:"Fill in your details."},st_3:{ka:"აირჩიე, სად გვწერ: WhatsApp, Instagram ან Messenger. შეკვეთის ტექსტი თავისით მზად იქნება.",en:"Choose where to message us: WhatsApp, Instagram or Messenger. Your order text will be ready."},st_4:{ka:"გამოგვიგზავნე. პირად შეტყობინებაში ანგარიშის ნომერს მოგწერთ, გადარიცხვის შემდეგ შეკვეთას დავადასტურებთ.",en:"Send it. We will message you our bank account and confirm your order after your transfer."},ord_copy:{ka:"ტექსტის კოპირება",en:"Copy text"},ord_copied:{ka:"ტექსტი დაკოპირდა — ჩააგდე ჩატში",en:"Text copied — paste it in the chat"},ord_fail:{ka:"ტექსტი ავტომატურად ვერ დაკოპირდა. მონიშნე ქვემოთ მოცემული ტექსტი, დააკოპირე და ჩასვი ჩატში.",en:"The text could not be copied automatically. Select the text below, copy it and paste it in the chat."},dl_m:{ka:"თბილისი: ჩაბარება მეტროსთან, {f_metro} (4–6 სამუშაო დღე)",en:"Tbilisi: handover at a metro station, {f_metro} (4–6 working days)"},dl_c:{ka:"თბილისი: კურიერი მისამართზე, {f_courier} (4–6 სამუშაო დღე)",en:"Tbilisi: courier to your address, {f_courier} (4–6 working days)"},dl_r:{ka:"თბილისის გარეთ: საქართველოს ფოსტა, მიტანა ფოსტაში, {f_post} (7–10 სამუშაო დღე)",en:"Outside Tbilisi: Georgian Post, delivery to a post office, {f_post} (7–10 working days)"},tot_all:{ka:"სულ",en:"Total"},free:{ka:"უფასო",en:"Free"},
+ f_phone:{ka:"ტელეფონი",en:"Phone"},f_name:{ka:"სახელი და გვარი",en:"Full name"},f_mail:{ka:"ელფოსტა (არასავალდებულო)",en:"Email (optional)"},f_pick:{ka:"აირჩიე სადგური",en:"Choose a station"},f_addr2:{ka:"ზუსტი მისამართი (ქუჩა, სახლი, სადარბაზო, სართული, ბინა)",en:"Exact address (street, building, entrance, floor, flat)"},f_city:{ka:"ქალაქი / მუნიციპალიტეტი (საქართველოს ფოსტა)",en:"City / municipality (Georgian Post)"},f_post:{ka:"კონკრეტული ფოსტის განყოფილება (არასავალდებულო)",en:"Specific post office (optional)"},f_pickc:{ka:"აირჩიე ქალაქი / მუნიციპალიტეტი",en:"Choose a city / municipality"},f_fill:{ka:"შეავსე ყველა ველი და ღილაკები გააქტიურდება.",en:"Fill in all fields and the buttons will unlock."},f_metro:{ka:"მეტროს სადგური",en:"Metro station"},f_addr:{ka:"მისამართი",en:"Address"},terms:{ka:"ვეთანხმები პირობებს",en:"I agree to the terms"},checkout:{ka:"შეკვეთის გაგზავნა",en:"Place order"},
+ err:{ka:"შეავსე სახელი, ტელეფონი და დაადასტურე პირობები.",en:"Fill in your name and phone, and accept the terms."},
+ done:{ka:"პროტოტიპი: შეკვეთა არ გაიგზავნა. რეალურ საიტზე აქ გადახდა ან დადასტურება იქნება.",en:"Prototype: no order was sent. On the live site, payment or confirmation happens here."}
+};
+var lang="ka",cart={};
+try{var sv=JSON.parse(localStorage.getItem("muusCart2")||"{}");if(sv&&typeof sv==="object")cart=sv}catch(e){}
+function t(k){var v=S[k];return tok(v&&v[lang]!==undefined?v[lang]:(v||k))}
+function $(i){return document.getElementById(i)}
+function fmt(n){return n+" ₾"}
+function pn(p){return p[lang]}
+var ASSET="a/";
+
+/* ================= VIEWS ================= */
+function card(p,big){
+ return '<article class="card"><a class="im" href="#'+p.s+'" aria-label="'+p.en+'">'+(p.top?'<span class="badge">'+t("top")+'</span>':'')+
+ '<img src="'+ASSET+'p/'+p.s+'-warm.jpg" alt="'+p.en+'" loading="lazy"><video muted loop playsinline preload="none" poster="'+ASSET+'p/'+p.s+'-warm.jpg" data-src="'+ASSET+'v/'+p.s+'.mp4" aria-hidden="true"></video></a>'+
+ '<div class="meta"><a href="#'+p.s+'"><h3>'+p.en+'<span>'+p.ka+'</span></h3></a><div class="sw"><i style="background:linear-gradient(90deg,'+p.a+','+p.b+')"></i>'+p.place[lang]+'</div>'+
+ '<div class="price">'+prHTML(p)+'<button class="add" data-add="'+p.s+'">'+t("add")+'</button></div></div></article>';
+}
+function dropBox(){return '<section class="s" id="drop"><div class="wrap"><div class="dropbox"><div><h2>'+t("drop_t")+'</h2><p>'+t("drop_s")+'</p></div><form id="dropForm"><label for="dropEmail" style="position:absolute;left:-9999px">Email</label><input id="dropEmail" type="email" required placeholder="email"><button class="btn grad" type="submit">'+t("drop_b")+'</button></form></div></div></section>'}
+function faqHTML(){return '<div class="faq">'+t("faq").map(function(f,i){return '<details'+(i===0?' open':'')+'><summary>'+f[0]+'</summary>'+(f[1].charAt(0)==='<'?f[1]:'<p>'+f[1]+'</p>')+'</details>'}).join('')+'</div>'}
+
+var WALL=["tetnuldi", "goderdzi", "kokhta", "shdugra", "mitarbi", "hatsvali", "soliko", "didveli"];
+function homeView(){
+ var feat=["shdugra","tetnuldi","hatsvali","didveli"].map(function(s){return card(find(s))}).join('');
+ var c=t("cat");
+ return '<section class="wall"><div class="wg">'+WALL.map(function(k){return '<video muted playsinline preload="auto" poster="'+ASSET+'p/'+k+'-warm.jpg" src="'+ASSET+'v/'+k+'.mp4" aria-hidden="true"></video>'}).join('')+'</div><div class="wov"><h1 class="wlogo"><img src="'+ASSET+'logo-w.png" alt="MUUS"></h1><p class="wsoon">'+t("ann")[0]+'</p></div></section>'+
+ '<section class="s"><div class="wrap"><div class="tiles">'+
+  '<a class="tile" href="#shop"><img src="'+ASSET+'t/shdugra-warm.jpg" alt="" loading="lazy"><div class="lb"><div><small class="up">'+t("live")+'</small><h3>'+c[0]+'</h3></div><span>&rarr;</span></div></a>'+
+  '<a class="tile" href="#sunglasses" style="background:#fff;border:1px solid var(--line)"><img src="'+ASSET+'g/g04-1.jpg" alt="" loading="lazy" style="object-fit:contain;padding:12%"><div class="lb"><div><small class="up">'+t("soon")+'</small><h3>'+c[1]+'</h3></div><span>&rarr;</span></div></a>'+
+  '<a class="tile" href="#smile"><img src="'+ASSET+'t/s4.jpg" alt="" loading="lazy"><div class="lb"><div><small class="up">'+t("soon")+'</small><h3>'+c[2]+'</h3></div><span>&rarr;</span></div></a>'+
+ '</div></div></section>'+
+ '<section class="s"><div class="wrap"><div class="sechead"><div><h2>'+t("start_s")+'</h2></div><a class="btn" href="#shop">'+t("see_all")+'</a></div><div class="grid">'+feat+'</div></div></section>'+
+ '<div class="m2" aria-hidden="true"><div>'+('<span>'+S.m2+'</span><span>&#9650;</span>').repeat(10)+'</div></div>'+
+ '<section class="s"><div class="wrap story"><div><span class="eyebrow up">'+t("st_eye")+'</span><h2>'+t("st_t")+'</h2><p>'+t("st_p")+'</p><a class="btn" href="#story">'+t("nav_story")+'</a></div><div class="svid"><video autoplay muted loop playsinline preload="auto" poster="'+ASSET+'v/story.jpg" src="'+ASSET+'v/story.mp4" aria-hidden="true"></video></div></div></section>'+
+ '<section class="s dark"><div class="wrap"><div class="sechead" style="justify-content:center;text-align:center"><div><h2>'+t("ba_t")+'</h2><p style="margin:10px auto 0">'+t("ba_s")+'</p></div></div>'+
+  '<div class="ba" id="ba"><img src="'+ASSET+'p/tetnuldi-cold.jpg" alt="Tetnuldi cold"><img class="w" id="baW" src="'+ASSET+'p/tetnuldi-warm.jpg" alt="Tetnuldi warm"><span class="tag up" style="left:14px">'+t("cold")+'</span><span class="tag up" style="right:14px">'+t("warm")+'</span><div class="line" id="baLine"></div><input type="range" id="baR" min="0" max="100" value="50" aria-label="Cold to warm"></div></div></section>'+
+ '<section class="s"><div class="wrap story"><div><h2>'+t("mat_t")+'</h2><p>'+t("mat_p")+'</p><div class="faq" style="margin-top:26px">'+t("mat_faq").map(function(f){return '<details><summary>'+f[0]+'</summary><p>'+f[1]+'</p></details>'}).join('')+'</div></div><div class="soon" style="grid-template-columns:1fr 1fr"><figure><img src="'+ASSET+'p/tetnuldi-detail.jpg" alt="" loading="lazy"></figure><figure><img src="'+ASSET+'p/shdugra-detail.jpg" alt="" loading="lazy"></figure></div></div></section>'+
+ '<section class="s"><div class="wrap"><div class="sechead"><div><h2>'+t("sun_t")+'</h2><p>'+t("sun_s")+'</p></div><a class="btn" href="#sunglasses">'+t("see_all")+'</a></div><div class="soon">'+[1,2,5,9].map(function(i){var n=("0"+i).slice(-2);return '<figure><img src="'+ASSET+'g/g'+n+'-1.jpg" alt="" loading="lazy" style="object-fit:contain;padding:10%"></figure>'}).join('')+'</div></div></section>'+
+ dropBox();
+}
+
+function shopView(){
+ var sort=window.__sort||"feat";var arr=P.slice();
+ if(sort==="name")arr.sort(function(a,b){return a.en<b.en?-1:1});
+ if(sort==="elev")arr.sort(function(a,b){return b.elev-a.elev});
+ return '<div class="wrap"><div class="phead"><div class="crumbs"><a href="#home">'+t("crumb_home")+'</a> / '+t("nav_shop")+'</div><h1>'+t("shop_t")+'</h1><p>'+t("shop_s")+'</p></div>'+
+ '<div class="toolbar"><span>'+P.length+' '+t("items")+'</span><label>'+t("sort")+' <select id="sortSel"><option value="feat"'+(sort==="feat"?" selected":"")+'>'+t("s_feat")+'</option><option value="name"'+(sort==="name"?" selected":"")+'>'+t("s_name")+'</option><option value="elev"'+(sort==="elev"?" selected":"")+'>'+t("s_elev")+'</option></select></label></div>'+
+ '<div class="grid">'+arr.map(function(p){return card(p)}).join('')+'</div></div>'+
+ '<section class="s" id="smile"><div class="wrap"><div class="sechead"><div><span class="eyebrow up">'+t("soon")+'</span><h2>'+t("smile_t")+'</h2></div></div><div class="soon">'+SM.map(function(m,k){return '<figure><a href="#lego-'+(k+1)+'" style="display:contents"><img src="'+ASSET+'s/s'+m.i[0]+'.jpg" alt="'+m.n.en+'" loading="lazy" style="cursor:pointer"><figcaption>'+m.n[lang]+' &middot; <b>'+fmt(35)+'</b></figcaption></a></figure>'}).join('')+'</div></div></section>';
+}
+
+function names(p){return ["warm","cold","front","back"].concat(p.nd?[]:["detail"],p.x||[])}
+function legoView(n){
+ var m=SM[n-1],imgs=m.i.map(function(i){return ASSET+'s/s'+i+'.jpg'});
+ return '<div class="wrap"><div class="phead" style="padding-bottom:0"><div class="crumbs"><a href="#home">'+t("crumb_home")+'</a> / <a href="#smile">'+t("smile_t")+'</a> / '+m.n.en+'</div></div>'+
+ '<div class="pdp"><div class="gal"><div class="thumbs" id="lthumbs">'+imgs.map(function(u,i){return '<button data-sm="'+i+'" aria-label="Photo '+(i+1)+'"'+(i===0?' aria-current="true"':'')+'><img src="'+u+'" alt=""></button>'}).join('')+'</div>'+
+ '<div class="gmain" id="lmain"><img src="'+imgs[0]+'" alt="'+m.n.en+'"></div></div>'+
+ '<div class="info"><div><span class="eyebrow up">'+t("soon")+'</span><h1>'+m.n[lang]+'</h1><div class="ka">'+t("smile_t")+'</div></div>'+
+ '<div><span class="pr">'+fmt(35)+'</span></div>'+
+ '<a class="btn" href="#smile">&larr; '+t("smile_t")+'</a>'+
+ '<div class="acc"><details open><summary>'+t("p_del")+'</summary>'+t("p_del_t")+'</details></div></div></div></div>';
+}
+function productView(p){
+ var imgs=names(p).map(function(n){return ASSET+'p/'+p.s+'-'+n+'.jpg'});
+ var others=P.filter(function(x){return x.s!==p.s}).slice(0,4);
+ return '<div class="wrap"><div class="phead" style="padding-bottom:0"><div class="crumbs"><a href="#home">'+t("crumb_home")+'</a> / <a href="#shop">'+t("nav_shop")+'</a> / '+p.en+'</div></div>'+
+ '<div class="pdp"><div class="gal"><div class="thumbs" id="thumbs">'+'<button data-g="v" aria-label="Video" aria-current="true"><img src="'+imgs[0]+'" alt=""></button>'+imgs.map(function(u,i){return '<button data-g="'+i+'" aria-label="Photo '+(i+1)+'"><img src="'+u+'" alt=""></button>'}).join('')+'</div>'+
+ '<div class="gmain" id="gmain"><video autoplay muted loop playsinline controls poster="'+imgs[0]+'" src="'+ASSET+'v/'+p.s+'.mp4"></video></div></div>'+
+ '<div class="info"><div><span class="eyebrow up">'+t("h_eye")+'</span><h1>'+p.en+'</h1><div class="ka">'+p.ka+'</div></div>'+
+ '<div class="sw"><i style="background:linear-gradient(90deg,'+p.a+','+p.b+');width:70px"></i>'+p.place[lang]+'</div>'+
+ '<div>'+(pct(ep(p),rg(p))?'<s class="was">'+fmt(rg(p))+'</s> ':'')+'<span class="pr">'+fmt(ep(p))+'</span> '+offHTML(p)+(pct(ep(p),rg(p))?'<div style="color:var(--mute);font-size:13px;margin-top:4px">'+t("launch")+'</div>':'')+'</div>'+
+ '<p style="color:var(--mute)">'+p.desc[lang]+'</p>'+
+ '<div class="seg" role="group"><button data-g="0" aria-pressed="false" id="sWarm">'+t("g_warm")+'</button><button data-g="1" aria-pressed="false" id="sCold">'+t("g_cold")+'</button></div>'+
+ '<button class="btn heat" data-add="'+p.s+'" style="font-size:16px;padding:16px">'+t("add")+'</button>'+
+ '<div class="acc"><details open><summary>'+t("p_about")+'</summary><p>'+p.why[lang]+'</p></details><details><summary>'+t("p_det")+'</summary><p>'+t("p_det_t")+'</p></details><details><summary>'+t("p_size")+'</summary><p>'+t("p_size_t")+'</p></details><details><summary>'+t("p_care")+'</summary><p>'+t("p_care_t")+'</p></details><details><summary>'+t("p_del")+'</summary>'+t("p_del_t")+'</details></div></div></div>'+
+ '<section class="s" style="padding-top:10px"><div class="sechead"><h2>'+t("more")+'</h2><a class="btn" href="#shop">'+t("see_all")+'</a></div><div class="grid">'+others.map(function(o){return card(o)}).join('')+'</div></section></div>';
+}
+
+function sunView(){
+ return '<div class="wrap"><div class="phead"><div class="crumbs"><a href="#home">'+t("crumb_home")+'</a> / '+t("nav_sun")+'</div><span class="eyebrow up">'+t("soon")+'</span><h1>'+t("sun_page_t")+'</h1></div>'+
+ '<div class="band" style="margin:26px 0;border-radius:24px;overflow:hidden"><img src="'+ASSET+'g/group1.jpg" alt="" loading="lazy"></div>'+
+ '<div class="grid" style="margin-bottom:50px">'+G.map(function(g,i){var n=("0"+(i+1)).slice(-2);return '<article class="card"><div class="im" style="background:#fff;border:1px solid var(--line)"><img src="'+ASSET+'g/g'+n+'-2.jpg" alt="'+g.p.en+'" loading="lazy" style="object-fit:contain;padding:8%"><img class="h" src="'+ASSET+'g/g'+n+'-1.jpg" alt="" loading="lazy" style="object-fit:contain;padding:8%;background:#fff"></div><div class="meta"><h3>'+g.p[lang]+'</h3><p style="font-size:13px;color:var(--mute);margin:2px 0 0">'+g.n[lang]+'</p><div class="price"><b>'+fmt(SUN)+'</b><button class="add" data-notify="1">'+t("notify")+'</button></div></div></article>'}).join('')+'</div></div>'+dropBox();
+}
+
+function storyView(){
+ return '<div class="wrap story" style="padding-top:20px"><div class="phead" style="padding:30px 0 0"><div class="crumbs"><a href="#home">'+t("crumb_home")+'</a> / '+t("nav_story")+'</div><h1>'+t("st_t")+'</h1><p>'+t("st_p")+'</p></div><div class="pv"><video autoplay muted loop playsinline preload="auto" poster="'+ASSET+'v/promo.jpg" src="'+ASSET+'v/promo.mp4" aria-hidden="true"></video></div></div>'+
+ '<section class="s"><div class="wrap"><div class="sechead"><div><h2>'+t("mts_s")+'</h2></div></div><div class="mts">'+P.map(function(p){return '<a class="mt'+(p.r?' ph':'')+(p.lt?' lt':'')+'" href="#'+p.s+'"'+(p.r?' style="background-image:url('+ASSET+'r/'+p.r+'.jpg);background-position:'+(p.rp||"42% 50%")+'"':'')+'><small class="up">'+t("elev")+'</small><b>'+p.elev.toLocaleString("en")+' m</b><span style="font-weight:700'+(p.rc?';color:'+p.rc:'')+'">'+p.en+' / '+p.ka+'</span><small>'+p.place[lang]+'</small></a>'}).join('')+'</div></div></section>'+
+dropBox();
+}
+
+function privacyView(){
+ var L=LEGAL[lang]?" "+(lang==="ka"?"გამყიდველი: ":"Seller: ")+LEGAL[lang]+".":"";
+ return '<div class="wrap"><div class="phead"><div class="crumbs"><a href="#home">'+t("crumb_home")+'</a> / '+t("pp_t")+'</div><h1 style="font-size:clamp(24px,6.4vw,48px)">'+t("pp_t")+'</h1></div><div class="legal">'+t("pp_body").replace("{legal}",L)+'</div></div>';
+}
+function contactView(){
+ return '<div class="wrap"><div class="two" style="padding:0 0 60px"><div><div class="phead" style="padding-bottom:12px"><div class="crumbs"><a href="#home">'+t("crumb_home")+'</a> / '+t("nav_contact")+'</div><h1>'+t("co_t")+'</h1><p>'+t("co_s")+'</p></div><div class="clinks">'+
+ '<a class="btn" href="mailto:official.muus@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>official.muus@gmail.com</a>'+
+ '<a class="btn" id="cIg" href="https://instagram.com/muus.ge" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3 10.5l7 2.5 2.5 7z"/><path d="M10 13l11-10"/></svg>Instagram @muus.ge</a>'+
+ '<a class="btn" id="cFb" href="https://www.facebook.com/profile.php?id=61596589646832" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg>Facebook</a>'+
+ '<a class="btn" href="https://www.tiktok.com/@muus.ge" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></svg>TikTok @muus.ge</a>'+
+ (CONTACT.wa?'<a class="btn" href="https://wa.me/'+CONTACT.wa+'" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>WhatsApp</a>':'')+
+ '</div></div>'+
+ '<div class="cfaq"><h2 style="font-size:26px;margin-bottom:16px">'+t("faq_t")+'</h2>'+faqHTML()+'</div></div></div>';
+}
+
+/* ================= STATIC CHROME ================= */
+function chrome(){
+ var a=t("ann");if(!promoOn())a=[a[0]];var a0=a;while(a.length<8)a=a.concat(a0);var row=a.map(function(s){return '<span>'+s+'</span><span><i>&#9650;</i></span>'}).join('');
+ $("ann").innerHTML='<div>'+row+row+row+row+'</div>';
+ $("nav").innerHTML=[["home","nav_home"],["shop","nav_shop"],["smile","nav_smile"],["sunglasses","nav_sun"],["story","nav_story"],["contact","nav_contact"]].map(function(x){return '<a href="#'+x[0]+'">'+t(x[1])+'</a>'}).join('');
+ $("cartLbl").textContent=t("cart");
+ 
+ $("foot").innerHTML='<div><img src="'+ASSET+'logo-w.png" alt="MUUS"><p>Tbilisi, Georgia</p><a href="mailto:official.muus@gmail.com">official.muus@gmail.com</a><a href="https://instagram.com/muus.ge" target="_blank" rel="noopener">Instagram @muus.ge</a><a href="https://www.facebook.com/profile.php?id=61596589646832" target="_blank" rel="noopener">Facebook</a><a href="https://www.tiktok.com/@muus.ge" target="_blank" rel="noopener">TikTok @muus.ge</a><a href="https://wa.me/995511415395" target="_blank" rel="noopener">WhatsApp</a></div><div><h4>'+t("ft_shop")+'</h4><a href="#shop">'+t("nav_shop")+'</a><a href="#sunglasses">'+t("nav_sun")+'</a><a href="#smile">'+t("smile_t")+'</a></div><div><h4>'+t("ft_info")+'</h4><a href="#story">'+t("nav_story")+'</a><a href="#contact">'+t("nav_contact")+'</a><a href="#drop">'+t("drop_t")+'</a><a href="#privacy">'+t("nav_pp")+'</a></div>';
+ renderCart();
+}
+
+/* ================= ROUTER ================= */
+function cartView(){
+ return '<div class="wrap"><div class="cartpg" style="padding-top:0">'+
+ '<div><div class="phead"><div class="crumbs"><a href="#home">'+t("crumb_home")+'</a> / '+t("cart_t")+'</div><h1>'+t("cart_t")+'</h1></div><div class="body" id="dBody" style="margin-top:14px"></div><div id="dUp"></div><a class="btn" href="#shop" style="margin-top:20px;display:inline-block">'+t("cont")+'</a></div>'+
+ '<div class="cartbox" id="dFoot"><div id="dSave" class="sv"></div><div id="dCode"></div>'+
+ '<div class="tot" style="font-size:15px;font-weight:600"><span>'+t("subtotal")+'</span><span id="dSub">0 &#8382;</span></div>'+
+ '<div class="tot" style="font-size:15px;font-weight:600"><span>'+t("delivery")+'</span><span id="dFee">0 &#8382;</span></div>'+
+ '<div class="tot"><span>'+t("tot_all")+'</span><span id="dTotal">0 &#8382;</span></div>'+
+ '<div class="steps"><h3>'+t("st_h")+'</h3><ol><li>'+t("st_1")+'</li><li>'+t("st_2")+'</li><li>'+t("st_3")+'</li><li>'+t("st_4")+'</li></ol></div>'+
+ '<fieldset><legend>'+t("delivery")+'</legend>'+[["metro","dl_m"],["courier","dl_c"],["post","dl_r"]].map(function(o){return '<label class="opt"><input type="radio" name="dl" value="'+o[0]+'"'+((window.__dl||"metro")===o[0]?' checked':'')+'><span>'+t(o[1])+'</span></label>'}).join('')+'</fieldset>'+
+ '<div id="ordForm" class="ordf"></div>'+
+ '<p id="ordNote" style="font-size:13px;color:var(--mute);margin:4px 0 10px"></p>'+
+ '<div id="ordBtns" style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn heat" id="ordWa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>WhatsApp</a><a class="btn" id="ordIg" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3 10.5l7 2.5 2.5 7z"/><path d="M10 13l11-10"/></svg>Instagram</a><a class="btn" id="ordFb" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg>Messenger</a><button class="btn" id="ordCp" type="button"></button></div><div id="dMsg" role="status"></div></div></div></div>';
+}
+var PAGES={privacy:privacyView,home:homeView,shop:shopView,sunglasses:sunView,story:storyView,contact:contactView,cart:cartView};
+var cur="home";
+function find(s){return P.filter(function(p){return p.s===s})[0]}
+function render(keepScroll){
+ var h=location.hash.replace("#",""),anchor=null;
+ if(h==="drop"){anchor="drop";h="home"}
+ if(h==="smile"){anchor="smile";h="shop"}
+ var lg=/^lego-([1-4])$/.exec(h);
+ var p=lg?null:find(h);
+ if(!lg&&!p&&!PAGES[h])h="home";
+ cur=h;
+ $("app").innerHTML=lg?legoView(+lg[1]):(p?productView(p):PAGES[h]());
+ document.title=(lg?SM[+lg[1]-1].n.en+" | ":p?p.en+" | ":h==="privacy"?t("pp_t")+" | ":"")+"MUUS Shop";
+ document.querySelectorAll("nav.main a").forEach(function(a){a.removeAttribute("aria-current");var k=a.getAttribute("href").slice(1);if((anchor==="smile"||lg)?k==="smile":(k===h||(p&&k==="shop")))a.setAttribute("aria-current","page")});
+ bind();wallSync();
+ if(anchor){var e=$(anchor);if(e)e.scrollIntoView()}else if(!keepScroll)window.scrollTo(0,0);
+}
+function wallSync(){
+ var vs=[].slice.call(document.querySelectorAll(".wg video"));if(!vs.length)return;
+ var busy=false;
+ function go(){vs.forEach(function(v){try{v.currentTime=0}catch(e){}});vs.forEach(function(v){var p=v.play();if(p&&p.catch)p.catch(function(){})})}
+ function ready(v){return new Promise(function(res){if(v.readyState>=3)return res();var d=function(){v.removeEventListener("canplaythrough",d);v.removeEventListener("canplay",d);res()};v.addEventListener("canplaythrough",d);v.addEventListener("canplay",d)})}
+ var timeout=new Promise(function(res){setTimeout(res,8000)});
+ Promise.race([Promise.all(vs.map(ready)),timeout]).then(function(){if(!document.body.contains(vs[0]))return;go()});
+ vs.forEach(function(v){v.addEventListener("ended",function(){if(busy)return;busy=true;setTimeout(function(){busy=false;if(document.body.contains(v))go()},250)})});
+}
+function bind(){
+ var r=$("baR");if(r)r.oninput=function(){var v=this.value;$("baW").style.clipPath="inset(0 0 0 "+v+"%)";$("baLine").style.left=v+"%"};
+ var ss=$("sortSel");if(ss)ss.onchange=function(){window.__sort=this.value;render(true)};
+ var df=$("dropForm");if(df)df.onsubmit=function(e){e.preventDefault();window.__dropMail=$("dropEmail").value.trim();window.__src="drop";puOpen(promoOn()?1:3)};
+ var cf=$("coForm");if(cf)cf.onsubmit=function(e){e.preventDefault();$("coMsg").textContent=t("f_ok");this.reset()};
+ var vids=document.querySelectorAll(".reel video");
+ if(vids.length&&"IntersectionObserver" in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){var v=en.target;if(en.isIntersecting){if(!v.src&&v.dataset.src)v.src=v.dataset.src;var pr=v.play();if(pr&&pr.catch)pr.catch(function(){})}else v.pause()})},{threshold:.4});
+  vids.forEach(function(v){io.observe(v)});
+ }
+ var gm=$("gmain");if(gm){var p=find(cur);window.__gal=p}
+ if($("dBody")){
+  renderCart();
+  document.querySelectorAll('input[name=dl]').forEach(function(r){r.onchange=function(){window.__dl=this.value;renderCart()}});
+  $("ordCp").onclick=function(){if(formReady())copyOrder(2200)};
+  $("ordIg").addEventListener("click",function(e){if(!formReady()){e.preventDefault();return}copyOrder(5000)});
+  $("ordFb").addEventListener("click",function(e){if(!formReady()){e.preventDefault();return}copyOrder(5000)});
+ }
+}
+document.addEventListener("click",function(e){
+ var sb=e.target.closest("[data-sm]");
+ if(sb&&$("lmain")){var lg=/^lego-([1-4])$/.exec(location.hash.slice(1));if(lg){var mm=SM[+lg[1]-1];$("lmain").innerHTML='<img src="'+ASSET+'s/s'+mm.i[+sb.dataset.sm]+'.jpg" alt="'+mm.n.en+'">';document.querySelectorAll("#lthumbs button").forEach(function(b){b.removeAttribute("aria-current");if(b===sb)b.setAttribute("aria-current","true")})}return}
+ var g=e.target.closest("[data-g]");
+ if(g&&$("gmain")){
+  var p=window.__gal,k=g.dataset.g,m=$("gmain");
+  if(k==="v"){m.innerHTML='<video autoplay muted loop playsinline controls src="'+ASSET+'v/'+p.s+'.mp4"></video>'}
+  else{m.innerHTML='<img src="'+ASSET+'p/'+p.s+'-'+names(p)[+k]+'.jpg" alt="'+p.en+'">'}
+  document.querySelectorAll("#thumbs button").forEach(function(b){b.removeAttribute("aria-current");if(b.dataset.g===k)b.setAttribute("aria-current","true")});
+  if($("sCold")){$("sWarm").setAttribute("aria-pressed",k==="0");$("sCold").setAttribute("aria-pressed",k==="1")}
+  return;
+ }
+ var a=e.target.closest("[data-add]");if(a){addItem(a.dataset.add);return}
+ var n=e.target.closest("[data-notify]");if(n){puOpen(6);return}
+ var q=e.target.closest("[data-q]");if(q){var k2=q.dataset.q;cart[k2]=Math.max(0,(cart[k2]||0)+(+q.dataset.d));if(!cart[k2])delete cart[k2];save();renderCart()}
+});
+
+document.addEventListener("mouseover",function(e){var a=e.target.closest&&e.target.closest(".card .im");if(!a||a.classList.contains("pl"))return;var v=a.querySelector("video");if(!v)return;if(!v.src)v.src=v.dataset.src;a.classList.add("pl");var pr=v.play();if(pr&&pr.catch)pr.catch(function(){})});
+document.addEventListener("mouseout",function(e){var a=e.target.closest&&e.target.closest(".card .im");if(!a||(e.relatedTarget&&a.contains(e.relatedTarget)))return;var v=a.querySelector("video");a.classList.remove("pl");if(v){v.pause();v.currentTime=0}});
+window.addEventListener("hashchange",function(){render()});
+
+/* ================= CART ================= */
+function formReady(){return count()>0&&formOk()}
+/* Copy the order text. Says "copied" only when it worked; otherwise shows the text to copy by hand. */
+function copyOrder(ms){
+ var txt=orderText(),box=$("dMsg");if(box)box.innerHTML="";
+ var ok=function(){toast(t("ord_copied"),ms)};
+ var manual=function(){
+  var ta=document.createElement("textarea");ta.value=txt;ta.setAttribute("readonly","");ta.style.cssText="position:fixed;top:0;left:0;opacity:0";document.body.appendChild(ta);ta.select();
+  var done=false;try{done=document.execCommand("copy")}catch(e){}document.body.removeChild(ta);
+  if(done)return ok();
+  if(box){box.innerHTML='<p style="font-size:13px;margin:10px 0 6px">'+t("ord_fail")+'</p><textarea readonly rows="8" style="width:100%;font:inherit;font-size:13px;padding:10px;border:1px solid var(--line);border-radius:10px"></textarea>';var a=box.querySelector("textarea");a.value=txt;a.focus();a.select()}};
+ if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(txt).then(ok,manual);else manual()}
+function save(){try{localStorage.setItem("muusCart2",JSON.stringify(cart));if(!count())localStorage.removeItem("muusOrd")}catch(e){}}
+function subtotal(){return Object.keys(cart).reduce(function(s,k){var p=find(k);return s+(p?ep(p)*cart[k]:0)},0)}
+function saved(){return Object.keys(cart).reduce(function(s,k){var p=find(k);return s+(p?(rg(p)-ep(p))*cart[k]:0)},0)}
+function count(){return Object.keys(cart).reduce(function(s,k){return s+(find(k)?cart[k]:0)},0)}
+function toast(m,ms){var x=$("toast");x.textContent=m;x.classList.add("on");clearTimeout(window.__tt);window.__tt=setTimeout(function(){x.classList.remove("on")},ms||2200)}
+function renderCart(){
+ var ids=Object.keys(cart).filter(function(k){return cart[k]>0&&find(k)});
+ $("cartCount").textContent=count();
+ if(!$("dBody"))return;
+ $("dBody").innerHTML=ids.length?ids.map(function(k){var p=find(k);return '<div class="li"><img src="'+ASSET+'p/'+k+'-warm.jpg" alt=""><div><h4>'+p.en+' / '+p.ka+'</h4><div class="qty"><button data-q="'+k+'" data-d="-1" aria-label="-">&minus;</button><span>'+cart[k]+'</span><button data-q="'+k+'" data-d="1" aria-label="+">+</button></div></div><b>'+(rg(p)>ep(p)?'<s class="was">'+fmt(rg(p)*cart[k])+'</s><br>':'')+fmt(ep(p)*cart[k])+'</b></div>'}).join(''):'<p class="empty">'+t("empty")+'</p>';
+ $("dSub").textContent=fmt(subtotal());$("dFee").textContent=fee()?fmt(fee()):t("free");$("dTotal").textContent=fmt(subtotal()+fee());
+ if(window.updOrder)updOrder();
+ var sv=saved();$("dSave").innerHTML=sv?(lang==="ka"?"პირველი დროპის ფასდაკლება: −":"First-drop discount: −")+fmt(sv):"";
+ $("dCode").innerHTML='';
+ var up=$("dUp");
+ if(up){var more=ids.length?P.filter(function(p){return !(cart[p.s]>0)}).slice(0,3):[];
+  up.innerHTML=more.length?'<div class="upsell"><h3>'+t("up_t")+'</h3><div class="ups">'+more.map(function(p){return '<div class="upc"><a href="#'+p.s+'"><img src="'+ASSET+'p/'+p.s+'-warm.jpg" alt=""></a><h4>'+p.en+' / '+p.ka+'</h4><div class="row"><span>'+(rg(p)>ep(p)?'<s class="was">'+fmt(rg(p))+'</s> ':'')+fmt(ep(p))+'</span><button class="add" data-add="'+p.s+'">'+t("add")+'</button></div></div>'}).join('')+'</div></div>':''}
+}
+function addItem(id){cart[id]=(cart[id]||0)+1;save();renderCart();toast(t("add")+" ✓")}
+$("openCart").onclick=function(){if(location.hash!=="#cart")location.hash="cart"};
+(function(){var hd=document.querySelector("header.top"),bg=$("burger"),bp=$("bgA");
+ function setM(o){hd.classList.toggle("mopen",o);bg.setAttribute("aria-expanded",o?"true":"false");bp.setAttribute("d",o?"M2 2l14 10M16 2L2 12":"M1 1.5h16M1 7h16M1 12.5h16")}
+ bg.onclick=function(){setM(!hd.classList.contains("mopen"))};
+ $("nav").addEventListener("click",function(e){if(e.target.closest("a"))setM(false)});
+ window.addEventListener("hashchange",function(){setM(false)});
+ document.addEventListener("keydown",function(e){if(e.key==="Escape")setM(false)});
+ window.addEventListener("resize",function(){if(innerWidth>820)setM(false)});
+})();
+/* Leads go to a Google Sheet through an Apps Script web app (google-apps-script/Code.gs).
+   Paste the web app URL (ends with /exec) below. Empty = nothing is sent. */
+/* Legal name of the seller for the privacy page, e.g. "ი/მ სახელი გვარი, ს/ნ 01234567890". Empty = line not shown. */
+var LEGAL={ka:"",en:""};
+var LEADS_URL="https://script.google.com/macros/s/AKfycbwTDWE7lCxeh0u3sQoFWhWTF56CAfUqBL8qK-iLuKfO1jbeCxlPUV5aDxj0JWPAWQHT/exec";
+function sendLead(d,form){
+ if(!LEADS_URL)return;
+ var hp=form&&form.querySelector('[name=website]');
+ d.website=hp?hp.value:"";d.lang=lang;d.page=location.hash.slice(1)||"home";
+ try{fetch(LEADS_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(d),keepalive:true}).catch(function(){})}catch(e){}
+}
+var HP='<input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">';
+var CONTACT={wa:"995511415395",ig:"muus.ge",tt:"muus.ge"};
+var FB_ID="61596589646832";
+var FEES={metro:0,courier:10,post:14};
+function fee(){return count()>0?(FEES[window.__dl||"metro"]||0):0}
+function ordId(){var k="muusOrd",v=null;try{v=localStorage.getItem(k)}catch(e){}
+ if(!v){v="MUUS-"+Math.random().toString(36).slice(2,8).toUpperCase();try{localStorage.setItem(k,v)}catch(e){}}return v}
+function place(list,v){var m=list.filter(function(x){return x[0]===v})[0];return m?(lang==="ka"?m[1]:m[0]):(v||"")}
+function dlKey(){return window.__dl||"metro"}
+function orderText(){
+ var ids=Object.keys(cart).filter(function(k){return cart[k]>0&&find(k)}),ka=lang==="ka",L=[],dk=dlKey();
+ L.push(ka?"გამარჯობა! მსურს შეკვეთა ("+ordId()+"):":"Hello! I would like to order ("+ordId()+"):");
+ L.push(ka?"პროდუქტები:":"Products:");
+ ids.forEach(function(k){var p=find(k);L.push("• "+p.en+" / "+p.ka+" - "+cart[k]+" × "+fmt(ep(p)))});
+ L.push((ka?"მიწოდება: ":"Delivery: ")+tok(dk==="metro"?(ka?"თბილისი, ჩაბარება მეტროსთან, {f_metro} (4–6 სამუშაო დღე)":"Tbilisi, handover at a metro station, {f_metro} (4–6 working days)"):dk==="courier"?(ka?"თბილისი, კურიერი მისამართზე, {f_courier} (4–6 სამუშაო დღე)":"Tbilisi, courier to your address, {f_courier} (4–6 working days)"):(ka?"თბილისის გარეთ, საქართველოს ფოსტა, მიტანა ფოსტაში, {f_post} (7–10 სამუშაო დღე)":"Outside Tbilisi, Georgian Post, delivery to a post office, {f_post} (7–10 working days)")));
+ L.push((ka?"სულ გადასახდელი: ":"Total to pay: ")+fmt(subtotal()+fee()));
+ var F=window.__f||{};
+ L.push((ka?"სახელი: ":"Name: ")+(F.name||""));L.push((ka?"ტელეფონი: ":"Phone: ")+(F.phone||""));
+ if(F.mail)L.push((ka?"ელფოსტა: ":"Email: ")+F.mail);
+ if(dk==="metro")L.push((ka?"მეტროს სადგური: ":"Metro station: ")+place(METRO,F.metro));
+ else if(dk==="courier")L.push((ka?"მისამართი: ":"Address: ")+(F.addr||""));
+ else{L.push((ka?"ქალაქი: ":"City: ")+place(CITIES,F.city));if(F.post)L.push((ka?"ფოსტის განყოფილება: ":"Post office: ")+F.post)}
+ return L.join("\n")}
+var METRO=[["Akhmeteli Theatre","ახმეტელის თეატრი"],["Sarajishvili","სარაჯიშვილი"],["Guramishvili","გურამიშვილი"],["Grmagele","გრმაგელე"],["Didube","დიდუბე"],["Gotsiridze","გოცირიძე"],["Nadzaladevi","ნაძალადევი"],["Station Square 1","სადგურის მოედანი 1"],["Marjanishvili","მარჯანიშვილი"],["Rustaveli","რუსთაველი"],["Freedom Square","თავისუფლების მოედანი"],["Avlabari","ავლაბარი"],["300 Aragveli","300 არაგველი"],["Isani","ისანი"],["Samgori","სამგორი"],["Varketili","ვარკეთილი"],["Station Square 2","სადგურის მოედანი 2"],["Tsereteli","წერეთელი"],["Technical University","ტექნიკური უნივერსიტეტი"],["Medical University","სამედიცინო უნივერსიტეტი"],["Delisi","დელისი"],["State University","სახელმწიფო უნივერსიტეტი"],["Vazha-Pshavela","ვაჟა-ფშაველა"]];
+var CITIES=[["Tbilisi","თბილისი"],["Rustavi","რუსთავი"],["Kutaisi","ქუთაისი"],["Batumi","ბათუმი"],["Telavi","თელავი"],["Abasha","აბაშა"],["Adigeni","ადიგენი"],["Ambrolauri","ამბროლაური"],["Aspindza","ასპინძა"],["Akhalkalaki","ახალქალაქი"],["Akhaltsikhe","ახალციხე"],["Akhmeta","ახმეტა"],["Bagdati","ბაღდათი"],["Bolnisi","ბოლნისი"],["Borjomi","ბორჯომი"],["Gardabani","გარდაბანი"],["Gori","გორი"],["Gurjaani","გურჯაანი"],["Dedoplistskaro","დედოფლისწყარო"],["Dmanisi","დმანისი"],["Dusheti","დუშეთი"],["Vani","ვანი"],["Zestaponi","ზესტაფონი"],["Zugdidi","ზუგდიდი"],["Tetritskaro","თეთრი წყარო"],["Terjola","თერჯოლა"],["Tianeti","თიანეთი"],["Kaspi","კასპი"],["Lagodekhi","ლაგოდეხი"],["Lanchkhuti","ლანჩხუთი"],["Lentekhi","ლენტეხი"],["Marneuli","მარნეული"],["Martvili","მარტვილი"],["Mestia","მესტია"],["Mtskheta","მცხეთა"],["Ninotsminda","ნინოწმინდა"],["Ozurgeti","ოზურგეთი"],["Oni","ონი"],["Sagarejo","საგარეჯო"],["Samtredia","სამტრედია"],["Sachkhere","საჩხერე"],["Senaki","სენაკი"],["Sighnaghi","სიღნაღი"],["Tkibuli","ტყიბული"],["Poti","ფოთი"],["Kareli","ქარელი"],["Keda","ქედა"],["Kobuleti","ქობულეთი"],["Kazbegi","ყაზბეგი"],["Kvareli","ყვარელი"],["Shuakhevi","შუახევი"],["Chokhatauri","ჩოხატაური"],["Chkhorotsku","ჩხოროწყუ"],["Tsageri","ცაგერი"],["Tsalenjikha","წალენჯიხა"],["Tsalka","წალკა"],["Tskaltubo","წყალტუბო"],["Chiatura","ჭიათურა"],["Kharagauli","ხარაგაული"],["Khashuri","ხაშური"],["Khelvachauri","ხელვაჩაური"],["Khobi","ხობი"],["Khoni","ხონი"],["Khulo","ხულო"]];
+function formOk(){var F=window.__f||{},dk=dlKey();if(!F.name||!F.phone||F.phone.replace(/\D/g,"").length<9)return false;if(dk==="metro")return !!F.metro;if(dk==="courier")return !!(F.addr&&F.addr.length>5);return !!F.city}
+function renderForm(){
+ var box=$("ordForm");if(!box)return;var key=dlKey()+"|"+lang;if(box.dataset.k===key)return;box.dataset.k=key;
+ var ka=lang==="ka",F=window.__f=window.__f||{},dk=dlKey();
+ function inp(id,lbl,type,extra){return '<label>'+lbl+'<input id="'+id+'" type="'+type+'" value="'+(F[id.slice(2)]||"").replace(/"/g,"&quot;")+'" '+(extra||"")+'></label>'}
+ var h=inp("f_name",t("f_name"),"text",'autocomplete="name"')+inp("f_phone",t("f_phone"),"tel",'autocomplete="tel" inputmode="tel"')+inp("f_mail",t("f_mail"),"email",'autocomplete="email"');
+ if(dk==="metro")h+='<label>'+t("f_metro")+'<select id="f_metro"><option value="">'+t("f_pick")+'</option>'+METRO.map(function(m){return '<option value="'+m[0]+'"'+(F.metro===m[0]?" selected":"")+'>'+(ka?m[1]:m[0])+'</option>'}).join('')+'</select></label>';
+ else if(dk==="courier")h+=inp("f_addr",t("f_addr2"),"text",'autocomplete="street-address"');
+ else h+='<label>'+t("f_city")+'<select id="f_city"><option value="">'+t("f_pickc")+'</option>'+CITIES.map(function(m){return '<option value="'+m[0]+'"'+(F.city===m[0]?" selected":"")+'>'+(ka?m[1]:m[0])+'</option>'}).join('')+'</select></label>'+inp("f_post",t("f_post"),"text");
+ h+='<p class="hint" id="ordHint">'+t("f_fill")+'</p>';
+ box.innerHTML=h;
+ box.querySelectorAll("input,select").forEach(function(el){el.addEventListener("input",function(){F[this.id.slice(2)]=this.value.trim();updOrder()});el.addEventListener("change",function(){F[this.id.slice(2)]=this.value.trim();updOrder()})})}
+function updOrder(){
+ if(!$("ordNote"))return;
+ renderForm();
+ var has=count()>0&&formOk(),txt=orderText(),q=encodeURIComponent(txt);
+ $("ordNote").textContent=t("ord_note");
+ var links={ordWa:"https://wa.me/"+CONTACT.wa+"?text="+q,ordIg:"https://ig.me/m/"+CONTACT.ig,ordFb:"https://m.me/"+FB_ID+"?text="+q};
+ Object.keys(links).forEach(function(id){var a=$(id);if(has){a.href=links[id];a.removeAttribute("aria-disabled");a.removeAttribute("tabindex")}else{a.removeAttribute("href");a.setAttribute("aria-disabled","true");a.setAttribute("tabindex","-1")}});
+ $("ordCp").textContent=t("ord_copy");$("ordCp").disabled=!has;
+ $("ordBtns").style.opacity=has?1:.4;$("ordBtns").style.pointerEvents=has?"auto":"none";
+ var hn=$("ordHint");if(hn)hn.style.display=(count()>0&&!has)?"block":"none"}
+
+
+/* ================= POPUP (prototype: nothing is sent) ================= */
+var PU={
+ t1:{ka:"სცადე იღბალი",en:"Try your luck"},s1:{ka:"გაახეხე ყუთი და გაიგე, რას იგებ.",en:"Scratch the box to see what you unlock"},
+ hid:{ka:"გაახეხე აქ",en:"Scratch here"},rev:{ka:"გამოაჩინე",en:"Reveal"},
+ t2:{ka:"გახსენი −{pct}%",en:"You unlocked −{pct}%"},
+ s2:{ka:"MUUS-ის პირველი მომხმარებლებისთვის {pct}%-იანი ფასდაკლება მოქმედებს {until}: {price} {reg}-ის ნაცვლად.",en:"First MUUS customers get {pct}% off {until}: {price} instead of {reg}."},
+ win:{ka:"−{pct}%",en:"−{pct}%"},
+ t3:{ka:"მიუთითე ელფოსტა",en:"Enter your email"},s3:{ka:"დროპის დაწყებისას ელფოსტით შეგატყობინებთ.",en:"We will email you when the drop opens."},
+ b3:{ka:"გაგრძელება",en:"Continue"},
+ t4:{ka:"დაასრულე რეგისტრაცია",en:"Finish signing up"},s4:{ka:"მიუთითე ტელეფონის ნომერი, რომ გაყიდვების დაწყება SMS-ით შეგატყობინოთ.",en:"Add your phone to get a text the moment sales open."},
+ b4:{ka:"დასრულება",en:"Finish"},skip:{ka:"გამოტოვება",en:"Skip this step"},
+ cons:{ka:"ვეთანხმები მარკეტინგული შეტყობინებების მიღებას (ელფოსტა/SMS). გაუქმება ნებისმიერ დროს შეიძლება. <a href=\"#privacy\" target=\"_blank\" rel=\"noopener\">კონფიდენციალურობის პოლიტიკა</a>",en:"I agree to receive marketing messages (email/SMS). You can unsubscribe at any time. <a href=\"#privacy\" target=\"_blank\" rel=\"noopener\">Privacy policy</a>"},
+ t5:{ka:"შენ უკვე სიაში ხარ!",en:"You are on the list!"},s5:{ka:"მადლობა! MUUS-ის პირველი მომხმარებლებისთვის {pct}%-იანი ფასდაკლება მოქმედებს {until} ({price} {reg}-ის ნაცვლად). დროპის დაწყებისას შეგატყობინებთ.",en:"Thank you! First MUUS customers get {pct}% off {until} ({price} instead of {reg}). We will tell you when the drop opens."},
+ b5:{ka:"მაღაზიაში გადასვლა",en:"Go to the shop"},
+ n_t:{ka:"მაცნობე",en:"Notify me"},n_s:{ka:"მიუთითე სახელი და ელფოსტა — გაყიდვაში რომ გამოვა, შეგატყობინებთ.",en:"Add your name and email and we will tell you when it is on sale."},
+ n_name:{ka:"სახელი",en:"Name"},n_b:{ka:"გაგზავნა",en:"Send"},n_e:{ka:"შეიყვანე სახელი, სწორი ელფოსტა და მონიშნე თანხმობა.",en:"Enter your name, a valid email and tick the consent box."},
+ n_ok:{ka:"მადლობა!",en:"Thank you!"},n_oks:{ka:"გაყიდვაში რომ გამოვა, შეგატყობინებთ.",en:"We will let you know when it is on sale."},n_x:{ka:"დახურვა",en:"Close"},
+ e1:{ka:"შეიყვანე სწორი ელფოსტა და მონიშნე თანხმობა.",en:"Enter a valid email and tick the consent box."},
+ e2:{ka:"შეიყვანე ტელეფონის სწორი ნომერი.",en:"Enter a valid phone number."},
+ copied:{ka:"კოდი დაკოპირდა",en:"Code copied"},
+ cd:{ka:"კოდი MUUS-LAUNCH გააქტიურებულია — პირველი დროპის ფასი ({price}) შენარჩუნებულია",en:"Code MUUS-LAUNCH active — first-drop price ({price}) locked"}
+};
+function pt(k){return tok(PU[k][lang])}
+var CODE="MUUS-LAUNCH",puLead={};
+function codeOn(){try{return localStorage.getItem("muusCode")===CODE}catch(e){return false}}
+function puOpen(step){$("pu").classList.add("on");puStep(step||1)}
+function puClose(){$("pu").classList.remove("on");window.__src=null;window.__dropMail=null;try{localStorage.setItem("muusPuSeen","1")}catch(e){}}
+function puStep(n){
+ var b=$("puB"),h="";
+ if(n===1){h='<h3 id="puT">'+pt("t1")+'</h3><p>'+pt("s1")+'</p><div class="scr" id="scr"><span>'+pt("win")+'<small>'+fmt(PRICE)+'</small></span><canvas id="scv" width="240" height="240" aria-label="'+pt("hid")+'"></canvas></div><button class="btn" id="puRev">'+pt("rev")+'</button>'}
+ if(n===2){h='<h3 id="puT">'+pt("t2")+'</h3><div class="scr"><span>'+pt("win")+'<small>'+fmt(PRICE)+'</small></span></div><p>'+pt("s2")+'</p><button class="btn heat" id="puNext">'+pt("b3")+'</button>'}
+ if(n===3){h='<h3 id="puT">'+pt("t3")+'</h3><p>'+pt("s3")+'</p><form id="puF3">'+HP+'<input id="puMail" type="email" required placeholder="email" autocomplete="email"><label class="cons"><input type="checkbox" id="puC"><span>'+pt("cons")+'</span></label><div class="perr" id="puE" role="alert"></div><button class="btn heat" type="submit">'+pt("b3")+'</button></form>'}
+ if(n===4){h='<h3 id="puT">'+pt("t4")+'</h3><p>'+pt("s4")+'</p><form id="puF4"><input id="puTel" type="tel" required placeholder="+995 5__ __ __ __" autocomplete="tel"><div class="perr" id="puE" role="alert"></div><button class="btn heat" type="submit">'+pt("b4")+'</button></form><button class="skip" id="puSkip">'+pt("skip")+'</button>'}
+ if(n===6){h='<h3 id="puT">'+pt("n_t")+'</h3><p>'+pt("n_s")+'</p><form id="puF6">'+HP+'<input id="puName" type="text" required placeholder="'+pt("n_name")+'" autocomplete="name"><input id="puMail6" type="email" required placeholder="email" autocomplete="email"><label class="cons"><input type="checkbox" id="puC6"><span>'+pt("cons")+'</span></label><div class="perr" id="puE" role="alert"></div><button class="btn heat" type="submit">'+pt("n_b")+'</button></form>'}
+ if(n===7){h='<h3 id="puT">'+pt("n_ok")+'</h3><p>'+pt("n_oks")+'</p><button class="btn heat" id="puCl">'+pt("n_x")+'</button>'}
+ if(n===5){try{localStorage.setItem("muusPuDone","1")}catch(e){}h='<h3 id="puT">'+pt("t5")+'</h3><p>'+pt(promoOn()?"s5":"n_oks")+'</p><button class="btn heat" id="puGo">'+pt("b5")+'</button>'}
+ b.innerHTML=h;
+ var g=function(i){return $(i)};
+ if(n===3&&window.__dropMail&&g("puMail"))g("puMail").value=window.__dropMail;
+ if(n===1)puScratch();
+ if(g("puRev"))g("puRev").onclick=function(){puStep(2)};
+ if(g("puNext"))g("puNext").onclick=function(){puStep(3)};
+ if(g("puF3"))g("puF3").onsubmit=function(e){e.preventDefault();var v=g("puMail").value.trim();if(!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(v)||!g("puC").checked){g("puE").textContent=pt("e1");return}puLead.email=v;sendLead({source:window.__src||"popup",email:v},this);puStep(5)};
+ if(g("puF6"))g("puF6").onsubmit=function(e){e.preventDefault();var nm=g("puName").value.trim(),v=g("puMail6").value.trim();if(nm.length<2||!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(v)||!g("puC6").checked){g("puE").textContent=pt("n_e");return}puLead.name=nm;puLead.email=v;sendLead({source:"sunglasses",name:nm,email:v},this);puStep(7)};
+ if(g("puCl"))g("puCl").onclick=puClose;
+ if(g("puF4"))g("puF4").onsubmit=function(e){e.preventDefault();var v=g("puTel").value.replace(/[^\d+]/g,"");if(v.replace(/\D/g,"").length<9){g("puE").textContent=pt("e2");return}puLead.phone=v;if(puLead.email)sendLead({source:window.__src||"popup",email:puLead.email,phone:v},this);puStep(5)};
+ if(g("puSkip"))g("puSkip").onclick=function(){puStep(5)};
+ if(g("puGo"))g("puGo").onclick=function(){puClose();location.hash="#shop"};
+}
+function puScratch(){
+ var c=$("scv"),x=c.getContext("2d"),d=false,done=false,lp=null;
+ var im=new Image();im.onload=function(){x.globalCompositeOperation="source-over";x.fillStyle="#fff";x.fillRect(0,0,240,240);x.drawImage(im,0,0,240,240);x.fillStyle="rgba(10,13,20,.85)";x.beginPath();x.roundRect?x.roundRect(60,196,120,28,14):x.rect(60,196,120,28);x.fill();x.fillStyle="#fff";x.font="700 12px 'Hanken Grotesk','Noto Sans Georgian',sans-serif";x.textAlign="center";x.fillText(pt("hid"),120,214)};im.src=ASSET+"gift.jpg";
+ x.fillStyle="#fff";x.fillRect(0,0,240,240);
+ function pos(e){var r=c.getBoundingClientRect(),p=e.touches?e.touches[0]:e;return[(p.clientX-r.left)*240/r.width,(p.clientY-r.top)*240/r.height]}
+ function scr(e){if(!d||done)return;e.preventDefault();var p=pos(e);x.globalCompositeOperation="destination-out";x.lineWidth=40;x.lineCap="round";x.beginPath();x.moveTo(lp?lp[0]:p[0],lp?lp[1]:p[1]);x.lineTo(p[0]+.01,p[1]);x.stroke();lp=p;chk()}
+ function chk(){var a=x.getImageData(0,0,240,240).data,n=0,t=0;for(var i=3;i<a.length;i+=160){t++;if(a[i]<30)n++}if(n/t>.45){done=true;setTimeout(function(){puStep(2)},300)}}
+ c.onmousedown=c.ontouchstart=function(e){d=true;lp=null;scr(e)};
+ c.onmousemove=c.ontouchmove=scr;
+ window.onmouseup=window.ontouchend=function(){d=false;lp=null};
+}
+function noDot(){document.querySelectorAll("h1,h2,h3,h4").forEach(function(h){var w=document.createTreeWalker(h,NodeFilter.SHOW_TEXT),n,l=null;while(n=w.nextNode())if(n.nodeValue.trim())l=n;if(l&&/[^.]\.\s*$/.test(l.nodeValue))l.nodeValue=l.nodeValue.replace(/\.\s*$/,"")})}
+try{new MutationObserver(noDot).observe(document.body,{childList:true,subtree:true,characterData:true})}catch(e){}noDot();
+$("puX").onclick=puClose;
+$("pu").onclick=function(e){if(e.target===this)puClose()};
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&$("pu").classList.contains("on"))puClose()});
+document.addEventListener("click",function(e){if(e.target.closest("[data-pu]")){e.preventDefault();puOpen(1)}});
+function puAuto(){if(!promoOn())return;try{if(!localStorage.getItem("muusPuDone")&&!sessionStorage.getItem("muusPuS")){sessionStorage.setItem("muusPuS","1");setTimeout(function(){puOpen(1)},900)}}catch(e){setTimeout(function(){puOpen(1)},900)}}
+
+/* ================= LANG + BOOT ================= */
+function setLang(l){lang=l;document.documentElement.lang=l;$("l-ka").setAttribute("aria-pressed",l==="ka");$("l-en").setAttribute("aria-pressed",l==="en");chrome();render(true);if($("pu").classList.contains("on")&&$("puB").querySelector("#scv")){puStep(1)}}
+$("l-ka").onclick=function(){setLang("ka")};$("l-en").onclick=function(){setLang("en")};
+chrome();render();
+loadPrices(function(changed){if(changed){chrome();render(true)}puAuto()});
+</script>
+</body>
+</html>
