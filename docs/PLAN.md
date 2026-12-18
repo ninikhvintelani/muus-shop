@@ -21,13 +21,13 @@
 
 - [ ] **Cloudflare:** ანგარიში dash.cloudflare.com-ზე (სჯობს official.muus@gmail.com), **Add a domain → muus.ge → Free**
 - [ ] **მაგთი:** nameserver-ები `ns1/ns2.hosting.magticom.ge` შეცვალე Cloudflare-ის მიცემული ორი მისამართით
-- [ ] **ტერმინალი:** ამ სესიაში `! npx wrangler login` → Allow
+- [x] **ტერმინალი:** `npx wrangler login` (2026-12-18)
 - [ ] **კონტაქტების ცხრილი:** ორი სატესტო ხაზი წაშალე (`test@muus.ge`, `test2@muus.ge`)
 - [ ] **კონფიდენციალურობის გვერდი:** გამყიდველის იურიდიული სახელი და ს/ნ (`LEGAL`), შენახვის ვადის („2 წელი“) დადასტურება
 
 ## Claude-ის გასაკეთებელი
 
-- [ ] Cloudflare-ზე ატვირთვა: `npx wrangler pages deploy site --project-name muus-shop`
+- [x] Cloudflare-ზე ატვირთვა: `npx wrangler deploy` → https://muus-shop.muus-shop.workers.dev (Pages ახლა Workers-ის ნაწილია)
 - [ ] muus.ge და www.muus.ge-ს მიბმა, HTTPS-ის შემოწმება
 - [ ] მობილურზე გამსუბუქება: მთავარი გვერდი ახლა ~12.7 MB-ს ტვირთავს (8 ვიდეო ერთად)
 - [ ] გაშვების შემდეგ: ფორმა → ცხრილი, შეკვეთა → WhatsApp, ლინკის გაზიარება Facebook-ზე
@@ -35,7 +35,7 @@
 ## გადასაწყვეტი
 
 - [ ] „სცადე იღბალი“ → „გახსენი შენი ფასდაკლება“? (ყველა ერთსა და იმავეს იგებს)
-- [ ] **GitHub-ზე ატვირთვა.** რეპოზიტორიუმი `ninikhvintelani`-ის ანგარიშზეა, ცვლილებები ლოკალურად შტოში `launch` დევს (commit `3f58a6f`). გადასაწყვეტია ორი რამ:
+- [x] **GitHub-ზე ატვირთვა** (2026-12-18, `main`, Akhvlediani-Saba როგორც collaborator, SSH `github-saba`). ქვემოთ წერია, რა ვარიანტები განვიხილეთ. რეპოზიტორიუმი `ninikhvintelani`-ის ანგარიშზეა, ცვლილებები ლოკალურად შტოში `launch` დევს (commit `3f58a6f`). გადასაწყვეტია ორი რამ:
   - **წვდომა:**
     1. *(რეკომენდაცია)* `ninikhvintelani` დაგამატებს თანამშრომლად: რეპოზიტორიუმი → Settings → Collaborators → Add people → შენი GitHub სახელი. შენ მოწვევას დაადასტურებ და ამ სესიაში შენი ანგარიშით შეხვალ.
     2. ან ტოკენი: Settings → Developer settings → Fine-grained tokens. მხოლოდ ამ რეპოზიტორიუმზე, Contents: Read and write, ვადა 7 დღე.

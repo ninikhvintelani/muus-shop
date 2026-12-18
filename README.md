@@ -7,13 +7,14 @@ MUUS-ის ონლაინ მაღაზია (muus.ge): თერმო�
 ```
 site/                  ← ატვირთვადი საიტი (ეს საქაღალდე მიდის ჰოსტინგზე)
   index.html           ← მთელი საიტი: ტექსტები, დიზაინი, კალათა, ფორმები
-  _headers             ← Cloudflare Pages: სურათების და ვიდეოების ქეში
+  _headers             ← Cloudflare: სურათების და ვიდეოების ქეში
   a/                   ← ფოტოები, ვიდეოები, ლოგო, ხატულები, გაზიარების სურათი (og.jpg)
 google-apps-script/
   Code.gs              ← სკრიპტი, რომელიც კონტაქტებს Google Sheets-ში წერს
   SETUP.md             ← კონტაქტების ცხრილის შექმნის ინსტრუქცია
 docs/
   PLAN.md              ← გაშვების გეგმა და დარჩენილი საქმეები
+wrangler.jsonc         ← Cloudflare-ზე ატვირთვის პარამეტრები
 ```
 
 ## ლოკალურად გაშვება
@@ -42,8 +43,13 @@ cd site && python3 -m http.server 8765
 - აქციის თარიღი ასე იწერება: `2026-12-31`, ხაზში „ბალაკლავის აქციის ფასი (...)“.
 - თარიღის გასვლის შემდეგ საიტი ჩვეულებრივ ფასს აჩვენებს და ფასდაკლების ფანჯარას აღარ ხსნის.
 
-## ატვირთვა (Cloudflare Pages)
+## ატვირთვა (Cloudflare Workers, static assets)
+
+`site/` საქაღალდე Cloudflare-ზე ასე იტვირთება (პარამეტრები `wrangler.jsonc`-შია):
 
 ```bash
-npx wrangler pages deploy site --project-name muus-shop
+npx wrangler login   # ერთხელ
+npx wrangler deploy
 ```
+
+მისამართები: https://muus.ge (როცა დომეინი მიბმულია) და https://muus-shop.muus-shop.workers.dev

@@ -1,0 +1,9 @@
+// Cloudflare deploy settings: the site is plain files from ./site, no server code.
+// Deploy: npx wrangler deploy
+{
+  "name": "muus-shop",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./site"
+  }
+}
