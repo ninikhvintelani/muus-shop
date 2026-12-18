@@ -737,25 +737,26 @@ function updOrder(){
 
 /* ================= POPUP (prototype: nothing is sent) ================= */
 var PU={
- t1:{ka:"სცადე იღბალი",en:"Try your luck"},s1:{ka:"გაახეხე ყუთი და გაიგე, რას იგებ.",en:"Scratch the box to see what you unlock"},
- hid:{ka:"გაახეხე აქ",en:"Scratch here"},rev:{ka:"გამოაჩინე",en:"Reveal"},
- t2:{ka:"გახსენი −{pct}%",en:"You unlocked −{pct}%"},
- s2:{ka:"MUUS-ის პირველი მომხმარებლებისთვის {pct}%-იანი ფასდაკლება მოქმედებს {until}: {price} {reg}-ის ნაცვლად.",en:"First MUUS customers get {pct}% off {until}: {price} instead of {reg}."},
+ t1:{ka:"გამოცადე იღბალი",en:"Try your luck"},s1:{ka:"გადაუსვი თითი ყუთს და გაიგე, რას მოიგებ.",en:"Scratch the box to see what you unlock"},
+ hid:{ka:"გადაუსვი აქ",en:"Scratch here"},rev:{ka:"გამოაჩინე",en:"Reveal"},
+ t2:{ka:"გილოცავ, −{pct}% შენია!",en:"You unlocked −{pct}%"},
+ b2:{ka:"ფასდაკლების მიღება",en:"Claim my discount"},
+ s2:{ka:"MUUS-ის პირველი მომხმარებლებისთვის {pct}%-იანი ფასდაკლება {until} მოქმედებს — {price}, {reg}-ის ნაცვლად.",en:"First MUUS customers get {pct}% off {until}: {price} instead of {reg}."},
  win:{ka:"−{pct}%",en:"−{pct}%"},
- t3:{ka:"მიუთითე ელფოსტა",en:"Enter your email"},s3:{ka:"დროპის დაწყებისას ელფოსტით შეგატყობინებთ.",en:"We will email you when the drop opens."},
+ t3:{ka:"დატოვე ელფოსტა",en:"Enter your email"},s3:{ka:"დროპის დაწყებისთანავე ელფოსტით შეგატყობინებთ.",en:"We will email you when the drop opens."},
  b3:{ka:"გაგრძელება",en:"Continue"},
- t4:{ka:"დაასრულე რეგისტრაცია",en:"Finish signing up"},s4:{ka:"მიუთითე ტელეფონის ნომერი, რომ გაყიდვების დაწყება SMS-ით შეგატყობინოთ.",en:"Add your phone to get a text the moment sales open."},
+ t4:{ka:"ბოლო ნაბიჯი",en:"Finish signing up"},s4:{ka:"დატოვე ტელეფონის ნომერი და გაყიდვების დაწყებისთანავე SMS-ით შეგატყობინებთ.",en:"Add your phone to get a text the moment sales open."},
  b4:{ka:"დასრულება",en:"Finish"},skip:{ka:"გამოტოვება",en:"Skip this step"},
- cons:{ka:"ვეთანხმები მარკეტინგული შეტყობინებების მიღებას (ელფოსტა/SMS). გაუქმება ნებისმიერ დროს შეიძლება. <a href=\"#privacy\" target=\"_blank\" rel=\"noopener\">კონფიდენციალურობის პოლიტიკა</a>",en:"I agree to receive marketing messages (email/SMS). You can unsubscribe at any time. <a href=\"#privacy\" target=\"_blank\" rel=\"noopener\">Privacy policy</a>"},
- t5:{ka:"შენ უკვე სიაში ხარ!",en:"You are on the list!"},s5:{ka:"მადლობა! MUUS-ის პირველი მომხმარებლებისთვის {pct}%-იანი ფასდაკლება მოქმედებს {until} ({price} {reg}-ის ნაცვლად). დროპის დაწყებისას შეგატყობინებთ.",en:"Thank you! First MUUS customers get {pct}% off {until} ({price} instead of {reg}). We will tell you when the drop opens."},
+ cons:{ka:"ვეთანხმები მარკეტინგული შეტყობინებების მიღებას (ელფოსტა და SMS). გამოწერის გაუქმება ნებისმიერ დროს შეგიძლია. <a href=\"#privacy\" target=\"_blank\" rel=\"noopener\">კონფიდენციალურობის პოლიტიკა</a>",en:"I agree to receive marketing messages (email/SMS). You can unsubscribe at any time. <a href=\"#privacy\" target=\"_blank\" rel=\"noopener\">Privacy policy</a>"},
+ t5:{ka:"უკვე სიაში ხარ!",en:"You are on the list!"},s5:{ka:"მადლობა! MUUS-ის პირველი მომხმარებლებისთვის {pct}%-იანი ფასდაკლება {until} მოქმედებს ({price}, {reg}-ის ნაცვლად). დროპის დაწყებისთანავე შეგატყობინებთ.",en:"Thank you! First MUUS customers get {pct}% off {until} ({price} instead of {reg}). We will tell you when the drop opens."},
  b5:{ka:"მაღაზიაში გადასვლა",en:"Go to the shop"},
- n_t:{ka:"მაცნობე",en:"Notify me"},n_s:{ka:"მიუთითე სახელი და ელფოსტა — გაყიდვაში რომ გამოვა, შეგატყობინებთ.",en:"Add your name and email and we will tell you when it is on sale."},
- n_name:{ka:"სახელი",en:"Name"},n_b:{ka:"გაგზავნა",en:"Send"},n_e:{ka:"შეიყვანე სახელი, სწორი ელფოსტა და მონიშნე თანხმობა.",en:"Enter your name, a valid email and tick the consent box."},
- n_ok:{ka:"მადლობა!",en:"Thank you!"},n_oks:{ka:"გაყიდვაში რომ გამოვა, შეგატყობინებთ.",en:"We will let you know when it is on sale."},n_x:{ka:"დახურვა",en:"Close"},
- e1:{ka:"შეიყვანე სწორი ელფოსტა და მონიშნე თანხმობა.",en:"Enter a valid email and tick the consent box."},
+ n_t:{ka:"მაცნობე",en:"Notify me"},n_s:{ka:"დატოვე სახელი და ელფოსტა — როგორც კი გაყიდვაში გამოვა, შეგატყობინებთ.",en:"Add your name and email and we will tell you when it is on sale."},
+ n_name:{ka:"სახელი",en:"Name"},n_b:{ka:"გაგზავნა",en:"Send"},n_e:{ka:"შეიყვანე სახელი, ელფოსტის სწორი მისამართი და მონიშნე თანხმობის ველი.",en:"Enter your name, a valid email and tick the consent box."},
+ n_ok:{ka:"მადლობა!",en:"Thank you!"},n_oks:{ka:"როგორც კი გაყიდვაში გამოვა, შეგატყობინებთ.",en:"We will let you know when it is on sale."},n_x:{ka:"დახურვა",en:"Close"},
+ e1:{ka:"შეიყვანე ელფოსტის სწორი მისამართი და მონიშნე თანხმობის ველი.",en:"Enter a valid email and tick the consent box."},
  e2:{ka:"შეიყვანე ტელეფონის სწორი ნომერი.",en:"Enter a valid phone number."},
  copied:{ka:"კოდი დაკოპირდა",en:"Code copied"},
- cd:{ka:"კოდი MUUS-LAUNCH გააქტიურებულია — პირველი დროპის ფასი ({price}) შენარჩუნებულია",en:"Code MUUS-LAUNCH active — first-drop price ({price}) locked"}
+ cd:{ka:"კოდი MUUS-LAUNCH გააქტიურებულია — პირველი დროპის ფასი ({price}) მოქმედებს",en:"Code MUUS-LAUNCH active — first-drop price ({price}) locked"}
 };
 function pt(k){return tok(PU[k][lang])}
 var CODE="MUUS-LAUNCH",puLead={};
@@ -765,7 +766,7 @@ function puClose(){$("pu").classList.remove("on");window.__src=null;window.__dro
 function puStep(n){
  var b=$("puB"),h="";
  if(n===1){h='<h3 id="puT">'+pt("t1")+'</h3><p>'+pt("s1")+'</p><div class="scr" id="scr"><span>'+pt("win")+'<small>'+fmt(PRICE)+'</small></span><canvas id="scv" width="240" height="240" aria-label="'+pt("hid")+'"></canvas></div><button class="btn" id="puRev">'+pt("rev")+'</button>'}
- if(n===2){h='<h3 id="puT">'+pt("t2")+'</h3><div class="scr"><span>'+pt("win")+'<small>'+fmt(PRICE)+'</small></span></div><p>'+pt("s2")+'</p><button class="btn heat" id="puNext">'+pt("b3")+'</button>'}
+ if(n===2){h='<h3 id="puT">'+pt("t2")+'</h3><div class="scr"><span>'+pt("win")+'<small>'+fmt(PRICE)+'</small></span></div><p>'+pt("s2")+'</p><button class="btn heat" id="puNext">'+pt("b2")+'</button>'}
  if(n===3){h='<h3 id="puT">'+pt("t3")+'</h3><p>'+pt("s3")+'</p><form id="puF3">'+HP+'<input id="puMail" type="email" required placeholder="email" autocomplete="email"><label class="cons"><input type="checkbox" id="puC"><span>'+pt("cons")+'</span></label><div class="perr" id="puE" role="alert"></div><button class="btn heat" type="submit">'+pt("b3")+'</button></form>'}
  if(n===4){h='<h3 id="puT">'+pt("t4")+'</h3><p>'+pt("s4")+'</p><form id="puF4"><input id="puTel" type="tel" required placeholder="+995 5__ __ __ __" autocomplete="tel"><div class="perr" id="puE" role="alert"></div><button class="btn heat" type="submit">'+pt("b4")+'</button></form><button class="skip" id="puSkip">'+pt("skip")+'</button>'}
  if(n===6){h='<h3 id="puT">'+pt("n_t")+'</h3><p>'+pt("n_s")+'</p><form id="puF6">'+HP+'<input id="puName" type="text" required placeholder="'+pt("n_name")+'" autocomplete="name"><input id="puMail6" type="email" required placeholder="email" autocomplete="email"><label class="cons"><input type="checkbox" id="puC6"><span>'+pt("cons")+'</span></label><div class="perr" id="puE" role="alert"></div><button class="btn heat" type="submit">'+pt("n_b")+'</button></form>'}
