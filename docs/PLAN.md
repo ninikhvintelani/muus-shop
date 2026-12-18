@@ -19,8 +19,8 @@
 
 ## შენ გასაკეთებელი (გაშვებამდე)
 
-- [ ] **Cloudflare:** ანგარიში dash.cloudflare.com-ზე (სჯობს official.muus@gmail.com), **Add a domain → muus.ge → Free**
-- [ ] **მაგთი:** nameserver-ები `ns1/ns2.hosting.magticom.ge` შეცვალე Cloudflare-ის მიცემული ორი მისამართით
+- [x] **Cloudflare:** muus.ge დამატებულია (Free). Nameserver-ები: `cheryl.ns.cloudflare.com`, `vicente.ns.cloudflare.com`
+- [x] **მაგთი:** nameserver-ები შეიცვალა (2026-12-18). ველოდებით .ge-ის რეესტრში გავრცელებას
 - [x] **ტერმინალი:** `npx wrangler login` (2026-12-18)
 - [ ] **კონტაქტების ცხრილი:** ორი სატესტო ხაზი წაშალე (`test@muus.ge`, `test2@muus.ge`)
 - [ ] **კონფიდენციალურობის გვერდი:** გამყიდველის იურიდიული სახელი და ს/ნ (`LEGAL`), შენახვის ვადის („2 წელი“) დადასტურება
@@ -28,7 +28,8 @@
 ## Claude-ის გასაკეთებელი
 
 - [x] Cloudflare-ზე ატვირთვა: `npx wrangler deploy` → https://muus-shop.muus-shop.workers.dev (Pages ახლა Workers-ის ნაწილია)
-- [ ] muus.ge და www.muus.ge-ს მიბმა, HTTPS-ის შემოწმება
+- [x] muus.ge და www.muus.ge საიტზე მიბმულია (`wrangler.jsonc` → routes)
+- [ ] nameserver-ების გავრცელების შემდეგ: muus.ge, www.muus.ge და HTTPS-ის შემოწმება
 - [ ] მობილურზე გამსუბუქება: მთავარი გვერდი ახლა ~12.7 MB-ს ტვირთავს (8 ვიდეო ერთად)
 - [ ] გაშვების შემდეგ: ფორმა → ცხრილი, შეკვეთა → WhatsApp, ლინკის გაზიარება Facebook-ზე
 

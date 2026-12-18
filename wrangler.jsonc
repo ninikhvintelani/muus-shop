@@ -3,7 +3,13 @@
 {
   "name": "muus-shop",
   "compatibility_date": "2026-12-01",
+  // keep the backup address muus-shop.muus-shop.workers.dev working
+  "workers_dev": true,
   "assets": {
     "directory": "./site"
-  }
+  },
+  "routes": [
+    { "pattern": "muus.ge", "custom_domain": true },
+    { "pattern": "www.muus.ge", "custom_domain": true }
+  ]
 }
