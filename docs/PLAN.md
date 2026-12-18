@@ -20,7 +20,7 @@
 ## შენ გასაკეთებელი (გაშვებამდე)
 
 - [x] **Cloudflare:** muus.ge დამატებულია (Free). Nameserver-ები: `cheryl.ns.cloudflare.com`, `vicente.ns.cloudflare.com`
-- [x] **მაგთი:** nameserver-ები შეიცვალა (2026-12-18). ველოდებით .ge-ის რეესტრში გავრცელებას
+- [x] **მაგთი:** nameserver-ები შეიცვალა და გავრცელდა (2026-12-18). Cloudflare zone: active
 - [x] **ტერმინალი:** `npx wrangler login` (2026-12-18)
 - [ ] **კონტაქტების ცხრილი:** ორი სატესტო ხაზი წაშალე (`test@muus.ge`, `test2@muus.ge`)
 - [ ] **კონფიდენციალურობის გვერდი:** გამყიდველის იურიდიული სახელი და ს/ნ (`LEGAL`), შენახვის ვადის („2 წელი“) დადასტურება
@@ -29,7 +29,7 @@
 
 - [x] Cloudflare-ზე ატვირთვა: `npx wrangler deploy` → https://muus-shop.muus-shop.workers.dev (Pages ახლა Workers-ის ნაწილია)
 - [x] muus.ge და www.muus.ge საიტზე მიბმულია (`wrangler.jsonc` → routes)
-- [ ] nameserver-ების გავრცელების შემდეგ: muus.ge, www.muus.ge და HTTPS-ის შემოწმება
+- [x] https://muus.ge და https://www.muus.ge მუშაობს, HTTPS სწორია (2026-12-18)
 - [x] მობილურზე გამსუბუქება (2026-12-18): ტელეფონზე პირველი ეკრანი 8.5 MB-დან 2.3 MB-მდე. პატარა ვიდეოები `a/v/m/`-შია, ქვედა ვიდეოები ხილვადობისას იტვირთება, „მონაცემების დაზოგვის“ რეჟიმში კედელზე სურათები ჩანს
 - [ ] გაშვების შემდეგ: ფორმა → ცხრილი, შეკვეთა → WhatsApp, ლინკის გაზიარება Facebook-ზე
 
