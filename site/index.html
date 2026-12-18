@@ -443,6 +443,12 @@ function $(i){return document.getElementById(i)}
 function fmt(n){return n+" ₾"}
 function pn(p){return p[lang]}
 var ASSET="a/";
+/* Phones get the small videos in a/v/m/ (480 px). With "data saver" or a 2G connection
+   the home wall shows still pictures only. */
+var LITE=(function(){var c=navigator.connection||{};return !!(c.saveData||/(^|-)2g$/.test(c.effectiveType||""))})();
+function small(){return LITE||window.matchMedia("(max-width:700px)").matches}
+function vid(n){return ASSET+"v/"+(small()?"m/":"")+n+".mp4"}
+function vposter(n,big){return small()?ASSET+"v/m/"+n+".jpg":big}
 
 /* ================= VIEWS ================= */
 function card(p,big){
@@ -458,7 +464,7 @@ var WALL=["tetnuldi", "goderdzi", "kokhta", "shdugra", "mitarbi", "hatsvali", "s
 function homeView(){
  var feat=["shdugra","tetnuldi","hatsvali","didveli"].map(function(s){return card(find(s))}).join('');
  var c=t("cat");
- return '<section class="wall"><div class="wg">'+WALL.map(function(k){return '<video muted playsinline preload="auto" poster="'+ASSET+'p/'+k+'-warm.jpg" src="'+ASSET+'v/'+k+'.mp4" aria-hidden="true"></video>'}).join('')+'</div><div class="wov"><h1 class="wlogo"><img src="'+ASSET+'logo-w.png" alt="MUUS"></h1><p class="wsoon">'+t("ann")[0]+'</p></div></section>'+
+ return '<section class="wall"><div class="wg">'+WALL.map(function(k){return '<video muted playsinline preload="'+(LITE?'none':'auto')+'" poster="'+vposter(k,ASSET+'p/'+k+'-warm.jpg')+'"'+(LITE?'':' src="'+vid(k)+'"')+' aria-hidden="true"></video>'}).join('')+'</div><div class="wov"><h1 class="wlogo"><img src="'+ASSET+'logo-w.png" alt="MUUS"></h1><p class="wsoon">'+t("ann")[0]+'</p></div></section>'+
  '<section class="s"><div class="wrap"><div class="tiles">'+
   '<a class="tile" href="#shop"><img src="'+ASSET+'t/shdugra-warm.jpg" alt="" loading="lazy"><div class="lb"><div><small class="up">'+t("live")+'</small><h3>'+c[0]+'</h3></div><span>&rarr;</span></div></a>'+
   '<a class="tile" href="#sunglasses" style="background:#fff;border:1px solid var(--line)"><img src="'+ASSET+'g/g04-1.jpg" alt="" loading="lazy" style="object-fit:contain;padding:12%"><div class="lb"><div><small class="up">'+t("soon")+'</small><h3>'+c[1]+'</h3></div><span>&rarr;</span></div></a>'+
@@ -466,7 +472,7 @@ function homeView(){
  '</div></div></section>'+
  '<section class="s"><div class="wrap"><div class="sechead"><div><h2>'+t("start_s")+'</h2></div><a class="btn" href="#shop">'+t("see_all")+'</a></div><div class="grid">'+feat+'</div></div></section>'+
  '<div class="m2" aria-hidden="true"><div>'+('<span>'+S.m2+'</span><span>&#9650;</span>').repeat(10)+'</div></div>'+
- '<section class="s"><div class="wrap story"><div><span class="eyebrow up">'+t("st_eye")+'</span><h2>'+t("st_t")+'</h2><p>'+t("st_p")+'</p><a class="btn" href="#story">'+t("nav_story")+'</a></div><div class="svid"><video autoplay muted loop playsinline preload="auto" poster="'+ASSET+'v/story.jpg" src="'+ASSET+'v/story.mp4" aria-hidden="true"></video></div></div></section>'+
+ '<section class="s"><div class="wrap story"><div><span class="eyebrow up">'+t("st_eye")+'</span><h2>'+t("st_t")+'</h2><p>'+t("st_p")+'</p><a class="btn" href="#story">'+t("nav_story")+'</a></div><div class="svid"><video class="lazyv" muted loop playsinline preload="none" poster="'+vposter("story",ASSET+'v/story.jpg')+'" data-src="'+vid("story")+'" aria-hidden="true"></video></div></div></section>'+
  '<section class="s dark"><div class="wrap"><div class="sechead" style="justify-content:center;text-align:center"><div><h2>'+t("ba_t")+'</h2><p style="margin:10px auto 0">'+t("ba_s")+'</p></div></div>'+
   '<div class="ba" id="ba"><img src="'+ASSET+'p/tetnuldi-cold.jpg" alt="Tetnuldi cold"><img class="w" id="baW" src="'+ASSET+'p/tetnuldi-warm.jpg" alt="Tetnuldi warm"><span class="tag up" style="left:14px">'+t("cold")+'</span><span class="tag up" style="right:14px">'+t("warm")+'</span><div class="line" id="baLine"></div><input type="range" id="baR" min="0" max="100" value="50" aria-label="Cold to warm"></div></div></section>'+
  '<section class="s"><div class="wrap story"><div><h2>'+t("mat_t")+'</h2><p>'+t("mat_p")+'</p><div class="faq" style="margin-top:26px">'+t("mat_faq").map(function(f){return '<details><summary>'+f[0]+'</summary><p>'+f[1]+'</p></details>'}).join('')+'</div></div><div class="soon" style="grid-template-columns:1fr 1fr"><figure><img src="'+ASSET+'p/tetnuldi-detail.jpg" alt="" loading="lazy"></figure><figure><img src="'+ASSET+'p/shdugra-detail.jpg" alt="" loading="lazy"></figure></div></div></section>'+
@@ -518,7 +524,7 @@ function sunView(){
 }
 
 function storyView(){
- return '<div class="wrap story" style="padding-top:20px"><div class="phead" style="padding:30px 0 0"><div class="crumbs"><a href="#home">'+t("crumb_home")+'</a> / '+t("nav_story")+'</div><h1>'+t("st_t")+'</h1><p>'+t("st_p")+'</p></div><div class="pv"><video autoplay muted loop playsinline preload="auto" poster="'+ASSET+'v/promo.jpg" src="'+ASSET+'v/promo.mp4" aria-hidden="true"></video></div></div>'+
+ return '<div class="wrap story" style="padding-top:20px"><div class="phead" style="padding:30px 0 0"><div class="crumbs"><a href="#home">'+t("crumb_home")+'</a> / '+t("nav_story")+'</div><h1>'+t("st_t")+'</h1><p>'+t("st_p")+'</p></div><div class="pv"><video class="lazyv" muted loop playsinline preload="none" poster="'+vposter("promo",ASSET+'v/promo.jpg')+'" data-src="'+vid("promo")+'" aria-hidden="true"></video></div></div>'+
  '<section class="s"><div class="wrap"><div class="sechead"><div><h2>'+t("mts_s")+'</h2></div></div><div class="mts">'+P.map(function(p){return '<a class="mt'+(p.r?' ph':'')+(p.lt?' lt':'')+'" href="#'+p.s+'"'+(p.r?' style="background-image:url('+ASSET+'r/'+p.r+'.jpg);background-position:'+(p.rp||"42% 50%")+'"':'')+'><small class="up">'+t("elev")+'</small><b>'+p.elev.toLocaleString("en")+' m</b><span style="font-weight:700'+(p.rc?';color:'+p.rc:'')+'">'+p.en+' / '+p.ka+'</span><small>'+p.place[lang]+'</small></a>'}).join('')+'</div></div></section>'+
 dropBox();
 }
@@ -577,7 +583,7 @@ function render(keepScroll){
  $("app").innerHTML=lg?legoView(+lg[1]):(p?productView(p):PAGES[h]());
  document.title=(lg?SM[+lg[1]-1].n.en+" | ":p?p.en+" | ":h==="privacy"?t("pp_t")+" | ":"")+"MUUS Shop";
  document.querySelectorAll("nav.main a").forEach(function(a){a.removeAttribute("aria-current");var k=a.getAttribute("href").slice(1);if((anchor==="smile"||lg)?k==="smile":(k===h||(p&&k==="shop")))a.setAttribute("aria-current","page")});
- bind();wallSync();
+ bind();if(!LITE)wallSync();
  if(anchor){var e=$(anchor);if(e)e.scrollIntoView()}else if(!keepScroll)window.scrollTo(0,0);
 }
 function wallSync(){
@@ -594,7 +600,7 @@ function bind(){
  var ss=$("sortSel");if(ss)ss.onchange=function(){window.__sort=this.value;render(true)};
  var df=$("dropForm");if(df)df.onsubmit=function(e){e.preventDefault();window.__dropMail=$("dropEmail").value.trim();window.__src="drop";puOpen(promoOn()?1:3)};
  var cf=$("coForm");if(cf)cf.onsubmit=function(e){e.preventDefault();$("coMsg").textContent=t("f_ok");this.reset()};
- var vids=document.querySelectorAll(".reel video");
+ var vids=document.querySelectorAll("video.lazyv");
  if(vids.length&&"IntersectionObserver" in window){
   var io=new IntersectionObserver(function(es){es.forEach(function(en){var v=en.target;if(en.isIntersecting){if(!v.src&&v.dataset.src)v.src=v.dataset.src;var pr=v.play();if(pr&&pr.catch)pr.catch(function(){})}else v.pause()})},{threshold:.4});
   vids.forEach(function(v){io.observe(v)});
