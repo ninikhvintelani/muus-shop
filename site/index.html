@@ -462,7 +462,7 @@ function faqHTML(){return '<div class="faq">'+t("faq").map(function(f,i){return 
 
 var WALL=["tetnuldi", "goderdzi", "kokhta", "shdugra", "mitarbi", "hatsvali", "soliko", "didveli"];
 function homeView(){
- var feat=["shdugra","tetnuldi","hatsvali","didveli"].map(function(s){return card(find(s))}).join('');
+ var feat=["tetnuldi","soliko","hatsvali","didveli"].map(function(s){return card(find(s))}).join('');
  var c=t("cat");
  return '<section class="wall"><div class="wg">'+WALL.map(function(k){return '<video muted playsinline preload="'+(LITE?'none':'auto')+'" poster="'+vposter(k,ASSET+'p/'+k+'-warm.jpg')+'"'+(LITE?'':' src="'+vid(k)+'"')+' aria-hidden="true"></video>'}).join('')+'</div><div class="wov"><h1 class="wlogo"><img src="'+ASSET+'logo-w.png" alt="MUUS"></h1><p class="wsoon">'+t("ann")[0]+'</p></div></section>'+
  '<section class="s"><div class="wrap"><div class="tiles">'+
